@@ -1,4 +1,4 @@
-/* 八上地理 · 非选择题题库（期末考试版）
+/* 八上地理 · 非选择题题库（全学期版）
    结构：
      1  基础工具与全局数据
      2  数据懒加载（首屏只读 11KB 聚合数据）
@@ -335,7 +335,7 @@ function renderHome(){
     '以 <b>深圳各区统考与名校校卷</b> 为主（'+g.local+' 组），附广东省内 '+g.extCities+' 市对照卷（'+g.extGroups+' 组），共覆盖 <b>'+
     (yrs[0]||'2020')+'—'+(yrs[yrs.length-1]||'2027')+'</b> 学年的<b>全部非选择题</b>：'+
     '材料题、综合题按章、课时、考点逐题练习，材料、配图、表格完整呈现，参考答案与逐问解析一题不漏；'+
-    '覆盖湘教版（2024）全册 <b>16 节</b>（期末考试版）。';
+    '覆盖湘教版（2024）全册 <b>15 节</b>（全学期版）。';
 
   if($('heroStats')) $('heroStats').innerHTML =
     '<div class="st"><div class="n">'+g.groups+'<small>组</small></div><div class="l">材料题</div></div>'+
@@ -349,7 +349,9 @@ function renderHome(){
   set('m1p', g.points+' 考点');
   set('m2n', g.groups+' 组');
   set('m3q', g.hotGroups+' 组');
-  set('m4n', ((g.stage&&g.stage['期末'])||0)+' 组');
+  set('m4n', ((g.stage&&g.stage['月考'])||0)+' 组');
+  set('m4mn', ((g.stage&&g.stage['期中'])||0)+' 组');
+  set('m4qn', ((g.stage&&g.stage['期末'])||0)+' 组');
   set('m5n', (g.schoolAll||[]).length+' 所');
   set('m6n', g.groups+' 组');
   set('m7n', Object.keys(mark).length+' 组');
@@ -1633,7 +1635,7 @@ function renderHandbook(){
   }
   var HB=window.MHB;
   var h='<div class="sec" style="margin-top:4px">'+
-    '<div class="sh"><span class="sn">HB</span><h2>'+esc(HB.title)+'</h2><span class="rt">期末考试版</span></div>'+
+    '<div class="sh"><span class="sn">HB</span><h2>'+esc(HB.title)+'</h2><span class="rt">全学期版</span></div>'+
     '<p class="ssub">'+esc(HB.sub)+'</p>'+
     '<div class="stats">'+HB.stats.map(function(s){
       return '<div class="st"><div class="n">'+esc(s.n)+'</div><div class="l">'+esc(s.l)+'</div></div>';
