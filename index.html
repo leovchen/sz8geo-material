@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="m-2026-12-14-k">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f1e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%232f5a44%22/%3E%3Cpath%20d%3D%22M32%2018v28%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M14%2017c6-2.6%2012-2.6%2018%200v29c-6-2.6-12-2.6-18%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.96%22/%3E%3Cpath%20d%3D%22M50%2017c-6-2.6-12-2.6-18%200v29c6-2.6%2012-2.6%2018%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.82%22/%3E%3Cpath%20d%3D%22M19%2024h8M19%2030h8M37%2024h8M37%2030h8%22%20stroke%3D%22%232f5a44%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.65%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%232f5a44%22/%3E%3Cpath%20d%3D%22M32%2018v28%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M14%2017c6-2.6%2012-2.6%2018%200v29c-6-2.6-12-2.6-18%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.96%22/%3E%3Cpath%20d%3D%22M50%2017c-6-2.6-12-2.6-18%200v29c6-2.6%2012-2.6%2018%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.82%22/%3E%3Cpath%20d%3D%22M19%2024h8M19%2030h8M37%2024h8M37%2030h8%22%20stroke%3D%22%232f5a44%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.65%22/%3E%3C/svg%3E">
+<title>深圳八上地理 · 期末非选择题题库</title>
+<link rel="dns-prefetch" href="//leovchen.github.io">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://gcore.jsdelivr.net" crossorigin>
+<script>window.__CDN_BASE="https://cdn.jsdelivr.net/gh/leovchen/sz8geo-material@main/";window.__IMG_BASE="https://gcore.jsdelivr.net/gh/leovchen/sz8geo-material@main/";window.__VDATA="20261214p";window.cdnUrl=function(rel){if(location.protocol==="https:"&&window.__CDN_BASE&&/^data\//.test(rel))return window.__CDN_BASE+rel+(rel.indexOf("?")<0?"?v="+window.__VDATA:"");return rel;};window.imgUrl=function(u){if(location.protocol==="https:"&&window.__IMG_BASE&&/^images\//.test(u))return window.__IMG_BASE+u;return u;};document.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&t.src&&t.src.indexOf("gcore.jsdelivr")>=0){var m=(t.getAttribute("src")||"").match(/(images\/[^?]+)/);if(m){t.src=m[1];}}},true);</script>
+<script defer>
+/* 衬线可用性检测：SimSun 大字号会发毛，检测到只有它时降级为黑体 */
+(function(){
+  try{
+    var probe=document.createElement('canvas').getContext('2d');
+    var txt='地理一题屏';
+    function widthOf(fam){
+      probe.font='700 64px '+fam;
+      return probe.measureText(txt).width;
+    }
+    var wSerif=widthOf('"Source Han Serif SC","Noto Serif SC","Songti SC","STSong",serif');
+    var wSimSun=widthOf('SimSun');
+    // 若"优质宋体"测出的宽度与 SimSun 完全一致，说明实际回退到了 SimSun
+    var onlySimSun=Math.abs(wSerif-wSimSun)<0.6;
+    // macOS / Linux 的宋体通常与 SimSun 度量不同；另外若环境有 Noto/SourceHan 则可判断
+    var hasGood=/Mac|Linux/i.test(navigator.platform||'');
+    if(onlySimSun&&!hasGood){document.documentElement.classList.add('no-serif');}
+  }catch(e){}
+})();
+</script>
+
+<style>
+
+/* 标题字体：直接用系统字体栈，不内嵌任何字库（避免子集缺字导致同一行混用两种字形） */
+:root{
+  --serif:"Source Han Serif SC","Noto Serif CJK SC","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
+  --paper:#f3f0e6; --card:#fffdf6; --card2:#f8f5eb;
+  --ink:#1f1d19; --ink2:#565044; --ink3:#685f50; --ink4:#756c5c;
+  --line:#e4dbc5; --line2:#d0c6ac;
+  --green:#2f5a44; --green2:#244834; --green-soft:#e6efe7;
+  --red:#a63a26; --red-soft:#f9e7e1;
+  --gold:#7d5f16; --gold-soft:#f7efd8;
+  --blue:#3a6288; --blue-soft:#e9eef5;
+  --purple:#6a4d8c; --purple-soft:#efe9f7;
+  --shadow:0 1px 2px rgba(60,50,35,.04),0 12px 32px -14px rgba(60,50,35,.18);
+  --r:16px;
+  --fs-stem:17px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.ic{width:15px;height:15px;flex:0 0 15px;stroke:currentColor;fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round;vertical-align:-2px}
+.ic.lg{width:19px;height:19px;flex:0 0 19px}
+.ic.sm{width:12px;height:12px;flex:0 0 12px}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px 96px}
+
+/* ===== 顶栏 ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(244,241,232,.93);
+  backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.tbin{max-width:1080px;margin:0 auto;padding:10px 28px;display:flex;align-items:center;gap:12px}
+.logo{width:32px;height:32px;border-radius:9px;flex:0 0 32px;display:grid;place-items:center;
+  background:linear-gradient(145deg,#3a6b51,#264a36);box-shadow:0 1px 3px rgba(38,74,54,.35)}
+.logo svg{width:18px;height:18px}
+.brand{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand b{font-size:14.5px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.brand .city{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.04em;
+  color:#fff;background:var(--red);padding:1.5px 6px;border-radius:4px;line-height:1.5;
+  vertical-align:1px;flex:0 0 auto}
+.brand span{font-size:12px;color:var(--ink3);white-space:nowrap}
+.navs{margin-left:auto;display:flex;align-items:center;gap:3px}
+.nv{padding:7px 13px;border-radius:9px;font-size:13.5px;color:var(--ink2);transition:.14s;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:5px}
+.nv .ic{opacity:.7}
+.nv.on .ic{opacity:1}
+.nv:hover{background:#eae4d5}
+.nv.on{background:var(--green);color:#fff}
+.hud{margin-left:8px;padding-left:12px;border-left:1px solid var(--line);display:flex;gap:11px}
+.hud span{font-size:11.5px;color:var(--ink3);white-space:nowrap}
+.hud b{color:var(--green);font-variant-numeric:tabular-nums}
+
+/* ===== Hero ===== */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:44px;align-items:center;padding:48px 0 28px}
+.hero-main{min-width:0}
+.cw{position:relative}
+.cw img{width:100%;display:block;border-radius:4px;background:#f7f4ea;
+  box-shadow:0 2px 6px rgba(60,50,35,.14),0 22px 44px -18px rgba(60,50,35,.4)}
+.cw .cap{margin-top:12px;text-align:center;line-height:1.5;display:flex;flex-direction:column;gap:1px}
+.cw .cap b{font-size:12px;color:var(--ink2);font-weight:600}
+.cw .cap span{font-size:11.5px;color:var(--ink4)}
+.tags{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tg{padding:5px 12px;border-radius:99px;font-size:11.5px;font-weight:600}
+.tg.red{background:var(--red);color:#fff}
+.tg.out{border:1px solid var(--line2);color:var(--ink2)}
+.hero h1{font-family:var(--serif);font-size:48px;line-height:1.34;letter-spacing:-.005em;
+  font-weight:700;margin-bottom:20px;color:#1e1c18;text-align:left;max-width:100%;
+  word-break:keep-all;overflow-wrap:normal}
+/* 关键词组整体不拆行；万一容器过窄，允许在词内退让，避免撑破布局 */
+.hero h1 .nw{display:inline-block;max-width:100%}
+/* 检测到系统无高质量宋体（典型 Windows 仅 SimSun）时，标题改用黑体，避免大字号伪粗毛边 */
+html.no-serif .hero h1{font-family:var(--sans);font-weight:700;letter-spacing:-.022em}
+html.no-serif .sh h2,html.no-serif .tc h3,html.no-serif .sec-h h2{font-family:var(--sans);letter-spacing:-.01em;font-weight:700}
+.hero h1 .ln{display:block}
+.hero h1 .nw{white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .sub{font-size:14.5px;color:var(--ink2);line-height:1.9;max-width:590px;margin-bottom:26px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:11px 21px;border-radius:10px;
+  font-size:13.5px;font-weight:600;transition:.15s;border:1px solid transparent;white-space:nowrap}
+.btn.pri{background:var(--green);color:#fff}
+.btn.pri:hover{background:var(--green2)}
+.btn.gho{background:var(--card);border-color:var(--line2);color:var(--ink2)}
+.btn.gho:hover{border-color:var(--ink3)}
+.btn.sm{padding:9px 16px;font-size:13px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px 14px}
+.st .n{font-size:23px;font-weight:700;letter-spacing:-.02em;line-height:1.18;font-variant-numeric:tabular-nums}
+.st .n small{font-size:12px;font-weight:500;color:var(--ink3);margin-left:1px}
+.st .l{font-size:12px;color:var(--ink3)}
+
+
+/* ===== 区块 ===== */
+.sec{margin-top:56px}
+.sh{display:flex;align-items:baseline;gap:11px;margin-bottom:6px;flex-wrap:wrap}
+.sn{font-size:11.5px;color:var(--gold);font-weight:700;letter-spacing:.12em}
+.sh h2{font-size:23px;font-family:var(--serif);letter-spacing:.005em;font-weight:700}
+.sh .rt{margin-left:auto;font-size:12px;color:var(--ink3);cursor:pointer;font-weight:500}
+.sh .rt:hover{color:var(--red)}
+.ssub{font-size:12.5px;color:var(--ink3);margin:0 0 18px 33px}
+
+/* ===== 入口 ===== */
+.modes{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.mode{position:relative;text-align:left;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:21px 22px;transition:.17s;display:flex;flex-direction:column;gap:4px;min-height:150px}
+.mode:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.mode .idx{font-size:12px;color:var(--ink3);letter-spacing:.14em;font-weight:600}
+.mode h3{font-size:18px;margin:1px 0 0;display:flex;align-items:center;gap:7px}
+.mode h3 .ic{color:var(--green);opacity:.85}
+.mode:hover h3 .ic{opacity:1}
+.mode h3 .nt{font-size:11px;background:var(--red);color:#fff;padding:1px 5px;border-radius:4px;
+  margin-left:6px;vertical-align:2px;font-weight:700;letter-spacing:.04em}
+.mode p{margin:3px 0 9px;font-size:12.8px;color:var(--ink2);line-height:1.65}
+.mode .mt{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.mode .mt i{font-style:normal;font-size:12px;padding:2.5px 8px;border-radius:5px;
+  background:var(--gold-soft);color:#7d5f16;font-weight:600}
+.mode .go{font-size:11.5px;color:var(--ink3);font-weight:600;margin-top:9px}
+.mode .ser{position:absolute;right:20px;top:17px;font-size:27px;font-weight:700;color:#c2b795;
+  letter-spacing:-.03em;font-variant-numeric:tabular-nums;transition:.17s}
+.mode:hover .ser{color:#dbc9a4}
+.mode.hi{background:linear-gradient(150deg,#fdfbf4,#f1f7f2);border-color:#cfe1d5}
+.mode.hi .ser{color:#cfe1d5}
+
+/* ===== 栅格 ===== */
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:11px;
+  padding:13px 14px;transition:.14s;display:flex;flex-direction:column;gap:2px;min-height:62px;justify-content:center}
+.tile:hover{border-color:var(--green);background:#fefdf8}
+.tile b{font-size:13.5px;font-weight:600;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile span{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tile.dim{background:#f8f5ec}
+.tile.dim b{color:var(--ink2)}
+
+/* ===== 单元课时 ===== */
+.ub{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:11px;overflow:hidden}
+.uh{display:flex;align-items:center;gap:14px;padding:16px 20px;text-align:left;width:100%}
+.uh:hover{background:#fefdf8}
+.un{width:38px;height:38px;flex:0 0 38px;border-radius:10px;display:grid;place-items:center;
+  font-size:12.5px;font-weight:700;background:var(--gold-soft);color:#7d5f16}
+.un.u2{background:var(--green-soft);color:var(--green)}
+.un.u3{background:var(--blue-soft);color:var(--blue)}
+.un.u4{background:var(--red-soft);color:var(--red)}
+.ui b{display:block;font-size:14.5px}
+.ui span{font-size:11.5px;color:var(--ink3)}
+.uc{margin-left:auto;font-size:11.5px;color:var(--ink3);text-align:right;font-variant-numeric:tabular-nums}
+.uc b{display:block;font-size:15px;color:var(--ink)}
+.expbtn{display:inline-flex;align-items:center;gap:5px;margin-left:12px;padding:6px 13px;
+  border-radius:99px;background:var(--green-soft);border:1px solid #cfe1d5;
+  color:var(--green);font-size:11.5px;font-weight:600;white-space:nowrap;transition:.15s;flex:0 0 auto}
+.ub:hover .expbtn{background:var(--green);border-color:var(--green);color:#fff}
+.ub.open .expbtn{background:var(--card2);border-color:var(--line2);color:var(--ink2)}
+.car{font-size:10.5px;transition:.2s;transform:rotate(0deg)}
+.ub.open .car{transform:rotate(180deg)}
+.ub.open .etxt{font-size:0}
+.ub.open .etxt::after{content:"收起";font-size:11.5px}
+.ls{display:none;border-top:1px solid var(--line);padding:9px 13px 14px}
+.ub.open .ls{display:block}
+.lr{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:9px;text-align:left;width:100%}
+.lr:hover{background:#f4f0e3}
+.lr .ln{font-size:12px;color:var(--ink3);min-width:40px;font-weight:600;font-variant-numeric:tabular-nums}
+.lr .lt{font-size:13.5px;font-weight:600}
+.lr .lc{margin-left:auto;font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.pr{display:flex;flex-wrap:wrap;gap:5px;padding:0 11px 10px 60px}
+.pc{padding:4px 10px;border-radius:6px;background:#f1ecdd;font-size:12px;color:var(--ink2)}
+.pc:hover{background:var(--green);color:#fff}
+
+/* ===== 排行 ===== */
+.ranks{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.rk{display:flex;align-items:center;gap:12px;padding:11px 18px;text-align:left;width:100%;
+  border-bottom:1px solid #f0ead9;transition:.13s}
+.rk:last-child{border-bottom:none}
+.rk:hover{background:#fefdf8}
+.rk .r{width:20px;font-size:11.5px;font-weight:700;color:var(--ink4);font-variant-numeric:tabular-nums}
+.rk:nth-child(-n+3) .r{color:var(--red)}
+.rk .t{font-size:13.5px;font-weight:600;min-width:170px}
+.rk .t s{text-decoration:none;font-weight:400;color:var(--ink3);font-size:12px;margin-left:6px}
+.rk .bar{flex:1;height:4px;background:#efe8d9;border-radius:2px;overflow:hidden;max-width:280px}
+.rk .bar i{display:block;height:100%;background:linear-gradient(90deg,#dbc59b,#35604a)}
+.rk .c{font-size:12px;color:var(--ink3);white-space:nowrap;min-width:78px;text-align:right;font-variant-numeric:tabular-nums}
+
+/* ===== 页面 ===== */
+.page{display:none}.page.on{display:block}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink2);padding:4px 0;margin-top:6px}
+.back:hover{color:var(--red)}
+.back::before{content:"←";font-size:13px}
+
+/* ===== 练习头 + 计时 ===== */
+.ph{position:sticky;top:53px;z-index:50;background:rgba(244,241,232,.96);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:8px 0 6px}
+.phrow{display:flex;align-items:center;gap:10px;flex-wrap:nowrap;min-height:30px}
+/* 标题 + 副标题压成一行；副标题放不下就先省略，不换行 */
+.phrow .pinfo{display:flex;align-items:baseline;gap:9px;min-width:0;flex:1 1 auto;overflow:hidden}
+.phrow .pt{font-size:15px;font-weight:700;line-height:1.3;font-family:var(--serif);
+  letter-spacing:.01em;flex:0 0 auto;white-space:nowrap}
+.phrow .ps{font-size:12px;color:var(--ink3);min-width:0;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;flex:1 1 auto}
+.timer{flex:0 0 auto;display:flex;align-items:baseline;gap:6px;background:var(--card);
+  border:1px solid var(--line);border-radius:8px;padding:4px 9px;line-height:1.2}
+.timer .ti{font-size:13.5px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em;color:var(--ink)}
+.timer .tl{font-size:10.5px;color:var(--ink4);letter-spacing:.04em}
+.timer.pause .ti{color:var(--ink4)}
+.pb{height:3px;background:#e9e2d2;margin-top:6px;overflow:hidden;border-radius:2px}
+.pb i{display:block;height:100%;background:var(--green);transition:width .3s}
+.qprog{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* ===== 题目 ===== */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:22px 26px 20px;margin-top:12px;box-shadow:var(--shadow)}
+.qm{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:11px}
+.chip{font-size:12px;padding:2.5px 9px;border-radius:5px;background:#f1ecdd;color:var(--ink2);font-weight:500}
+.chip.u1{background:var(--gold-soft);color:#7d5f16}
+.chip.u2{background:var(--green-soft);color:var(--green)}
+.chip.u3{background:var(--blue-soft);color:var(--blue)}
+.chip.u4{background:var(--red-soft);color:var(--red)}
+.chip.hard{background:#f8e8e3;color:var(--red)}
+.chip.img{background:#efe9f7;color:#6a4d8c}
+.chip.mock{background:var(--gold-soft);color:#7d5f16}
+.qn{margin-left:8px;font-size:12px;color:var(--ink4);font-variant-numeric:tabular-nums;flex:0 0 auto}
+.qid{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:12px;
+  font-weight:700;letter-spacing:.03em;color:var(--ink3);background:var(--card2);
+  border:1px solid var(--line);border-radius:5px;padding:2px 7px;cursor:pointer;
+  font-variant-numeric:tabular-nums;transition:.13s;white-space:nowrap}
+.qid:hover{color:var(--green);border-color:var(--green);background:var(--green-soft)}
+.qid .ic{opacity:.55}
+.qid:hover .ic{opacity:1}
+.stem{font-size:var(--fs-stem);line-height:1.9;letter-spacing:.004em}
+/* 题干正文加粗（不含表格文字，否则表头/单元格会糊成一片） */
+.stem>p{font-weight:700}
+.stem p{margin:0 0 9px}
+
+/* 题干内表格（dataset 里 class="qtbl"）：必须显式描边，否则浏览器渲染成无框裸表 */
+
+/* 材料题表格（class="mtbl"）显式描边 */
+.mtbl{border-collapse:collapse;width:100%;margin:10px 0;font-size:13.5px;background:#fff}
+.mtbl th,.mtbl td{border:1px solid var(--line2,#cfc7b4);padding:8px 10px;text-align:left;
+  vertical-align:top;line-height:1.5;color:var(--ink2,#3b3832)}
+.mtbl th{background:#f1ecdd;font-weight:600}
+.mtbl tr:nth-child(even) td{background:#fcf9ef}
+.qtbl{border-collapse:collapse;width:100%;margin:10px 0;font-size:13.5px;background:#fff}
+.qtbl th,.qtbl td{border:1px solid var(--line2,#cfc7b4);padding:8px 10px;text-align:left;
+  vertical-align:top;line-height:1.5;color:var(--ink2,#3b3832)}
+.qtbl th{background:#f1ecdd;font-weight:600}
+.qtbl tr:nth-child(even) td{background:#fcf9ef}
+.stem .passage-table{border-collapse:collapse;width:100%;margin:13px 0;font-size:13px}
+.stem .passage-table td{border:1px solid var(--line2);padding:8px 10px;vertical-align:top;line-height:1.62;font-weight:400}
+.stem .passage-table tr:first-child td{background:#f5f0e3;font-weight:600}
+/* 表格内的配图：限制尺寸，避免原图把表格撑破 */
+.stem .passage-table td img.tblimg{display:block;margin:4px auto;width:auto;height:auto;
+  max-width:100%;max-height:190px;object-fit:contain;border:0;background:none}
+/* 题干/正文配图：一张居中；多张自动并排一行，窄屏才换行 */
+.qimgs{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;
+  gap:10px;margin:14px 0}
+.qimgs .qimg{margin:0;flex:0 1 auto}
+.qimg{display:block;width:auto;height:auto;max-width:100%;max-height:360px;
+  min-width:120px;   /* 源图过小（如货币图 50px）时按比例放大到可辨 */
+  margin:14px auto;border-radius:6px;border:1px solid var(--line);background:#fff;
+  object-fit:contain}
+/* 一行内多图时降低单图最大高度，避免把首屏撑爆 */
+.qimgs.multi .qimg{max-height:210px}
+@media(max-width:620px){
+  .qimgs.multi{gap:8px}
+  .qimgs.multi .qimg{max-height:150px}
+}
+.noimg{font-size:12px;color:var(--ink3);background:var(--card2);border:1px dashed var(--line2);
+  border-radius:8px;padding:9px 12px;margin:12px 0;line-height:1.7}
+.opts{display:grid;gap:8px;margin:19px 0 2px}
+.opt{display:flex;align-items:flex-start;gap:12px;padding:13px 16px;border:1px solid var(--line);
+  border-radius:11px;background:#fff;text-align:left;transition:.13s;font-size:15px;
+  line-height:1.7;width:100%}
+.opt:hover:not(.locked){border-color:var(--line2);background:#fffdf6}
+.opt .k{flex:0 0 22px;height:22px;border-radius:6px;background:#f1ecdd;color:var(--ink2);
+  font-size:11.5px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.opt .v{flex:1;min-width:0}
+.opt .v img{display:block;max-width:200px;max-height:160px;margin:6px 0;border-radius:5px}
+.opt.right{border-color:#6f9b82;background:var(--green-soft)}
+.opt.right .k{background:var(--green);color:#fff}
+.opt.wrong{border-color:#c4straw;border-color:#c8806e;background:var(--red-soft)}
+.opt.wrong .k{background:var(--red);color:#fff}
+.opt.dim{opacity:.5}
+.opt.locked{cursor:default}
+
+/* ===== 解析 ===== */
+.exp{margin-top:18px;border-top:1px solid var(--line);padding-top:16px;display:none}
+.exp.on{display:block;animation:fin .25s}
+@keyframes fin{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+.ansb{display:flex;align-items:center;gap:10px;background:var(--card2);border:1px solid var(--line);
+  border-radius:10px;padding:12px 15px;margin-bottom:15px;flex-wrap:wrap}
+.ansb .lb{font-size:12px;color:var(--ink3);font-weight:600}
+.ansb .lt2{width:24px;height:24px;border-radius:6px;background:var(--green);color:#fff;
+  display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:0 0 24px}
+.ansb .tx{font-size:13.5px;font-weight:600;flex:1;min-width:120px}
+.ansb.bad .lt2{background:var(--red)}
+.es{margin-bottom:17px}.es:last-child{margin-bottom:0}
+.eh{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;padding:2.5px 9px;
+  border-radius:5px;background:#f0ead8;color:#6b5c39;margin-bottom:9px}
+.eh.g{background:var(--green-soft);color:var(--green)}
+.eh.r{background:var(--red-soft);color:var(--red)}
+.eh.b{background:var(--blue-soft);color:var(--blue)}
+.eh.y{background:var(--gold-soft);color:#7d5f16}
+.eb{font-size:13.5px;color:var(--ink2);line-height:1.85;white-space:pre-wrap}
+.ox{display:flex;gap:9px;padding:10px 13px;border:1px solid var(--line);border-radius:9px;
+  background:#fff;margin-bottom:6px;font-size:12.8px;line-height:1.72}
+.ox:last-child{margin-bottom:0}
+.ox .mk{flex:0 0 18px;height:18px;border-radius:5px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;margin-top:3px}
+.ox.y .mk{background:var(--green);color:#fff}
+.ox.n .mk{background:#c8806e;color:#fff}
+.ox .tk{color:var(--ink2);min-width:0}
+.ox .tk b{color:var(--ink);font-weight:700}
+.ox.na{opacity:.55}
+.errb{background:var(--red-soft);border:1px solid #e9c9bf;border-radius:9px;padding:11px 14px;
+  font-size:12.8px;color:#7d3524;line-height:1.78}
+.memb{background:var(--green-soft);border:1px solid #cfe1d5;border-radius:9px;padding:11px 14px;
+  font-size:13px;color:#294c3b;line-height:1.78;font-weight:500}
+.tl{display:flex;gap:6px;flex-wrap:wrap}
+.tl i{font-style:normal;font-size:12px;padding:2.5px 9px;border-radius:99px;
+  border:1px solid var(--line2);color:var(--ink2);background:#fff}
+.ml{font-size:12px;color:var(--ink4);margin-top:15px;padding-top:11px;
+  border-top:1px dashed var(--line);line-height:1.75}
+.ml b{color:var(--ink3);font-weight:600}
+
+/* ===== 操作条 ===== */
+/* 桌面：上一题 | 用时 | ——弹性留白—— 提示 | 下一题（贴最右，鼠标不用来回找） */
+.act{display:flex;gap:9px;margin:20px 0 12px;align-items:center;flex-wrap:wrap}
+.act #btnPrev{order:1}
+.act .qt{order:2}
+.act .sp{order:3;margin-left:auto;margin-right:14px;font-size:12px;color:var(--ink3);text-align:right}
+.act #btnNext{order:4;flex:0 0 auto}
+.act .qt{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+/* 桌面把「下一题」做大一号、略宽，成为视觉与点击的落点 */
+@media(min-width:901px){
+  .act #btnNext{padding-left:22px;padding-right:22px;min-width:116px;justify-content:center}
+  .act{margin-bottom:18px}
+}
+
+/* ===== 底部操作条（手机） ===== */
+.qnav{display:none}
+@media(max-width:900px){
+  .qnav.on{display:flex;align-items:center;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:70;
+    padding:9px 14px calc(9px + env(safe-area-inset-bottom));
+    background:rgba(253,251,244,.97);backdrop-filter:blur(14px);
+    border-top:1px solid var(--line2);box-shadow:0 -6px 20px -12px rgba(60,50,35,.3)}
+  .qnb{display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    padding:11px 15px;border-radius:10px;font-size:14px;font-weight:600;
+    background:var(--card2);border:1px solid var(--line2);color:var(--ink2);
+    transition:.13s;flex:0 0 auto}
+  .qnb:active{transform:scale(.97)}
+  .qnb:disabled{opacity:.35}
+  .qnb.pri{background:var(--green);border-color:var(--green);color:#fff;flex:1;
+    box-shadow:0 2px 8px -2px rgba(47,90,68,.5)}
+  .qnb .ic{opacity:.85}
+  .qnb.pri.wait{background:var(--card);border-color:var(--line2);color:var(--ink3);
+    box-shadow:none;font-weight:500}
+  .qnc{flex:0 0 auto;font-size:12.5px;color:var(--ink3);font-variant-numeric:tabular-nums;
+    padding:0 2px;text-align:center;line-height:1.2}
+  .qnc b{font-size:15px;font-weight:700;color:var(--ink)}
+  .qnc s{text-decoration:none;color:var(--ink4);margin:0 1px}
+  #page-quiz.on{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  /* 练习页内操作条在手机上隐藏，统一走底部固定条 */
+  #page-quiz .act{display:none}
+}
+
+/* ===== 轻提示 ===== */
+#toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,12px);z-index:200;
+  background:rgba(38,34,28,.93);color:#fff;font-size:13px;line-height:1.6;
+  padding:10px 18px;border-radius:9px;opacity:0;pointer-events:none;
+  transition:.22s;max-width:80vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 详情加载态 ===== */
+.qload{display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:44vh;gap:16px;color:var(--ink3)}
+.qload p{font-size:13.5px;margin:0}
+.spin{width:26px;height:26px;border-radius:50%;border:3px solid var(--line2);
+  border-top-color:var(--green);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ===== 搜题 ===== */
+.srchbar{display:flex;align-items:center;gap:10px;margin:6px 0 14px;padding:12px 16px;
+  background:var(--card);border:1px solid var(--line2);border-radius:12px;transition:.15s}
+.srchbar:focus-within{border-color:var(--green);box-shadow:0 0 0 3px rgba(47,90,68,.09)}
+.srchbar .ic{color:var(--ink3);flex:0 0 auto}
+.srchbar input{flex:1;min-width:0;border:none;outline:none;background:none;
+  font-size:15px;color:var(--ink);font-family:inherit;-webkit-appearance:none;appearance:none}
+.srchbar input::-webkit-search-cancel-button,.srchbar input::-webkit-search-decoration{-webkit-appearance:none;display:none}
+.srchbar input::placeholder{color:var(--ink4)}
+.srchclr{width:26px;height:26px;border-radius:50%;background:var(--card2);color:var(--ink3);
+  font-size:12px;display:none;place-items:center;flex:0 0 26px}
+.srchclr.on{display:grid}
+.srchfilters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.srchfilters .fc{font-size:12px;padding:5px 12px}
+.srchmeta{font-size:12.5px;color:var(--ink3);margin-bottom:10px;line-height:1.7}
+.srchmeta b{color:var(--green);font-weight:700}
+.hit{display:block;width:100%;text-align:left;padding:14px 16px;margin-bottom:9px;
+  background:var(--card);border:1px solid var(--line);border-radius:11px;transition:.14s}
+.hit:hover{border-color:var(--line2);box-shadow:0 2px 10px -4px rgba(60,50,35,.22)}
+.hit .hs{font-size:13.5px;color:var(--ink);line-height:1.72;margin-bottom:7px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hit .hs em{font-style:normal;background:#fff3c4;color:#7a4f00;font-weight:700;
+  padding:0 1px;border-radius:2px}
+.hit .hm{display:flex;gap:7px;flex-wrap:wrap;font-size:11.5px;color:var(--ink3);
+  align-items:center}
+.hit .hm .k{background:var(--card2);border:1px solid var(--line);border-radius:4px;
+  padding:1px 6px;color:var(--ink2)}
+.hit .hm .k.g{background:var(--green-soft);border-color:#cfe1d5;color:var(--green)}
+.hit .hm .k.r{background:var(--red-soft);border-color:#f0cfc6;color:var(--red)}
+
+/* ===== 结果 ===== */
+.res{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:32px 26px;margin-top:24px;text-align:center;box-shadow:var(--shadow);display:none}
+.res.on{display:block}
+.ring{width:132px;height:132px;margin:0 auto 16px;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:grid;place-items:center;font-size:30px;
+  font-weight:700;font-variant-numeric:tabular-nums}
+.ring .num small{font-size:12px;color:var(--ink3);font-weight:500;display:block;text-align:center;margin-top:-3px}
+.res h2{font-size:20px;margin-bottom:5px}
+.res .dsc{font-size:13px;color:var(--ink2);margin-bottom:20px}
+.rs{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-bottom:18px}
+.rsd{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px}
+.rsd .n{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.rsd .l{font-size:12px;color:var(--ink3)}
+
+/* ===== 列表 ===== */
+.lrow{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);
+  border-radius:11px;padding:13px 15px;text-align:left;width:100%;transition:.13s;margin-bottom:8px}
+.lrow:hover{border-color:var(--green);background:#fefdf8}
+.lrow .lm{flex:1;min-width:0}
+.lrow .lt{font-size:13.5px;font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow .ls{font-size:12px;color:var(--ink3);display:block;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow .lc{font-size:12px;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pb2{width:56px;height:3px;background:#efe8d9;border-radius:2px;overflow:hidden;flex:0 0 56px}
+.pb2 i{display:block;height:100%;background:var(--gold)}
+.fgrid{display:grid;gap:7px;margin:14px 0 16px;padding:13px 15px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px}
+.frow{display:flex;align-items:center;gap:11px}
+.flab{flex:0 0 34px;font-size:12px;font-weight:700;color:var(--ink4);letter-spacing:.06em;line-height:1.5}
+
+.frow .filters{margin:0;display:flex;gap:5px;flex-wrap:wrap}
+.filters .fc{font-size:11.5px;padding:5px 11px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 12px}
+.fc{padding:7px 14px;border-radius:99px;border:1px solid var(--line2);background:var(--card);
+  font-size:12.5px;color:var(--ink2);transition:.13s}
+.fc:hover{border-color:var(--ink3)}
+.fc.on{background:var(--green);border-color:var(--green);color:#fff}
+.empty{text-align:center;padding:66px 20px;color:var(--ink3)}
+.empty .ei{font-size:30px;opacity:.3;margin-bottom:10px}
+.empty h3{font-size:15px;color:var(--ink2);margin-bottom:5px}
+.empty p{font-size:12.5px;margin:0 0 16px}
+.wrow{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:14px 16px;
+  margin-bottom:8px;text-align:left;width:100%}
+.wrow:hover{border-color:var(--line2)}
+.wrow .ws{font-size:12.8px;line-height:1.68;margin-bottom:7px;display:-webkit-box;
+  -webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.wrow .wm{font-size:12px;color:var(--ink3);display:flex;gap:10px;flex-wrap:wrap}
+.wrow .wm b{color:var(--green)}
+.wrow .wm s{color:var(--red);text-decoration:none}
+
+/* ===== 技巧 ===== */
+.tnav{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 22px;padding:9px 0;
+  position:sticky;top:53px;background:rgba(244,241,232,.96);backdrop-filter:blur(12px);z-index:40}
+.tipdl{display:flex;align-items:center;gap:10px;margin:2px 0 18px;flex-wrap:wrap}
+.tipdl>span{font-size:11.5px;color:var(--ink4)}
+.tnav a{padding:6px 13px;border-radius:99px;border:1px solid var(--line2);font-size:11.5px;
+  color:var(--ink2);background:var(--card);transition:.13s;cursor:pointer}
+.tnav a:hover{border-color:var(--green);color:var(--green)}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 28px;margin-bottom:15px;scroll-margin-top:130px}
+.tc .th{display:flex;align-items:baseline;gap:9px;margin-bottom:3px;flex-wrap:wrap}
+.tc h3{font-size:20px;font-family:var(--serif);letter-spacing:.01em}
+.tc .tsub{font-size:12px;color:var(--ink3);margin-bottom:18px}
+.steps{display:grid;gap:12px}
+.step{display:flex;gap:13px;align-items:flex-start}
+.step .sbn{flex:0 0 25px;height:25px;border-radius:7px;background:var(--gold-soft);color:#7d5f16;
+  display:grid;place-items:center;font-size:11.5px;font-weight:700;margin-top:2px}
+.step .sc>b{display:block;font-size:14px;font-weight:700;margin-bottom:3px;line-height:1.6}
+.step .sc p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.9}
+.step .sc p b,.step .sc p i,.step .sc p em{display:inline;font-weight:700;color:var(--ink)}
+/* 正文里的行内加粗（张冠李戴等）保持同行 */
+.step .sc p b{background:linear-gradient(transparent 62%,var(--gold-soft) 62%)}
+.tbl{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+.tbl th{background:#f1ecdd;font-weight:600;text-align:left;padding:9px 11px;
+  border:1px solid var(--line2);font-size:11.5px;color:var(--ink2)}
+.tbl td{padding:9px 12px;border:1px solid var(--line);color:var(--ink2);vertical-align:top;line-height:1.75}
+.tbl tr:nth-child(even) td{background:#fcf9ef}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.pair b{display:block;font-size:12.8px;color:var(--ink);margin-bottom:3px}
+.pair p{margin:0;font-size:12.2px;color:var(--ink2);line-height:1.72}
+.hl{background:linear-gradient(transparent 62%,#f4e5bb 62%);font-weight:600;color:var(--ink)}
+footer{margin-top:58px;padding-top:22px;border-top:1px solid var(--line);font-size:12px;
+  color:var(--ink4);line-height:1.95}
+footer b{color:var(--ink2)}
+
+/* ===== 平板 ===== */
+@media(max-width:900px){
+  .wrap{padding:0 20px 84px}
+  .tbin{padding:10px 20px}
+  .hero{grid-template-columns:minmax(0,1fr) 210px;gap:30px;padding:38px 0 22px}
+  .hero h1{font-size:42px}
+  .g4{grid-template-columns:repeat(3,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+}
+/* ===== 手机 ===== */
+@media(max-width:620px){
+  :root{--fs-stem:16px}
+  /* 手机：标题独占左侧，封面竖排贴右侧空位 */
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:12px;
+    align-items:start;padding:22px 0 16px}
+  .hero-main{display:contents}
+  .hero .tags{grid-column:1;grid-row:1;margin-bottom:0;flex-wrap:wrap;gap:5px;row-gap:5px}
+  .hero h1{grid-column:1;grid-row:2;font-size:25px;line-height:1.44;letter-spacing:0;
+    max-width:none;margin:13px 0 0}
+  .hero .sub{grid-column:1;grid-row:3;font-size:13.5px;line-height:1.85;margin:13px 0 0}
+  .hero .cta{grid-column:1/-1;grid-row:4;margin:16px 0 0}
+  .hero .stats{grid-column:1/-1;grid-row:5;margin-top:16px}
+  .hero .cw{grid-column:2;grid-row:1/3;align-self:start;margin:2px 0 0;width:100%;
+    background:none;border:none;padding:0;display:block}
+  .hero .cw img{width:100%;border-radius:4px;
+    box-shadow:0 2px 5px rgba(60,50,35,.14),0 12px 24px -12px rgba(60,50,35,.35)}
+  .hero .cap{margin-top:7px;text-align:center}
+  .hero .cap b{font-size:11px;line-height:1.45;display:block}
+  .hero .cap span{display:none}   /* 窄栏放不下，手机上只留书名，完整说明在页脚 */
+  .hero .tags .tg{font-size:12px;padding:4px 10px}
+  .hero .tags .tg.out{white-space:normal;line-height:1.45}
+  .wrap{padding:0 15px 76px}
+  .tbin{padding:9px 15px;gap:9px}
+  .brand span{display:none}
+  .brand b{font-size:13.5px}
+  .nv{padding:6px 10px;font-size:12.5px}
+  .navs .nv:not(.on){display:none}
+  .hud{display:none}
+  .btn{padding:10px 16px;font-size:13px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .modes{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .g2{grid-template-columns:1fr}
+  .pairs{grid-template-columns:1fr}
+  .qcard{padding:17px 15px 15px}
+  .ph{top:49px}
+  .res .rs{grid-template-columns:repeat(3,1fr)}
+  .sec{margin-top:38px}
+  .sh h2{font-size:19px}
+  .sec .ssub{margin-left:0}
+  .pr{padding-left:12px}
+  .rk .t{min-width:0;flex:1}
+  .rk .bar{display:none}
+  .tc{padding:20px 16px}
+  .fgrid{padding:11px 12px;gap:8px}
+  .frow{flex-direction:column;align-items:flex-start;gap:5px}
+  .flab{flex:none}
+  .fand{display:none}
+  .filters .fc{font-size:12px;padding:4px 9px}
+}
+@media(max-width:380px){
+  .hero{grid-template-columns:minmax(0,1fr) 74px;gap:10px}
+  .hero h1{font-size:23px;line-height:1.46}
+}
+@media print{
+  .topbar,.navs,.act,.filters,.tnav,.tipdl,.back,footer,#toast,.qnav{display:none!important}
+  html,body{background:#fff!important;color:#111!important}
+  .wrap{max-width:none;padding:0;margin:0}
+  .page{display:none!important}
+  .page.on{display:block!important}
+  #page-tips .sec{margin:0}
+  #page-tips .sh{border:0;margin:0 0 6px}
+  #page-tips .sh h2{font-size:20pt}
+  #page-tips .ssub{font-size:9.5pt;color:#555;margin-bottom:10pt}
+  .tc{display:block!important;break-inside:avoid;page-break-inside:avoid;
+      box-shadow:none!important;border:0!important;border-top:1px solid #ddd!important;
+      border-radius:0!important;padding:10pt 0 8pt!important;background:#fff!important;margin:0!important}
+  .tc:first-of-type{border-top:0!important}
+  .tc h3{font-size:15pt;margin:0 0 4pt;font-weight:700;color:#000}
+  .tc .th{display:flex;align-items:baseline;gap:8pt;margin-bottom:2pt}
+  .tc .tsub{font-size:9.5pt;color:#555;margin-bottom:8pt;line-height:1.6}
+  /* 专题小标签改成黑白描边，避免打印出大片色块 */
+  .tc .eh{background:none!important;color:#000!important;border:1px solid #666!important;
+    border-radius:2pt!important;font-size:8.5pt;padding:1pt 5pt!important}
+  .tc p,.tc li,.tc td,.tc th{font-size:9.5pt;line-height:1.75;color:#111}
+  .tc table{width:100%;border-collapse:collapse;margin:6pt 0}
+  .tc th,.tc td{border:1px solid #ccc;padding:3pt 5pt;vertical-align:top}
+  .tc th{background:#f2f2f2!important;font-weight:700}
+  .eh{border:1px solid #999;color:#333;background:none!important}
+  .tc b,.tc strong{font-weight:700}
+  @page{margin:15mm 14mm}
+}
+
+/* ===== 非选择题题库 · 在选择题题库设计系统之上的扩展 ===== */
+
+/* 非选择题卡片 */
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:26px 28px 22px;margin-bottom:16px}
+.mhead{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:14px}
+.mhead .qid{margin-left:auto;font-size:12px;color:var(--ink4);border:1px solid var(--line);
+  border-radius:7px;padding:3px 8px;display:inline-flex;align-items:center;gap:4px;cursor:pointer;
+  background:var(--card2);font-variant-numeric:tabular-nums}
+.mhead .qid:hover{border-color:var(--line2);color:var(--ink2)}
+
+/* 题干引入语 */
+.mstem{font-family:var(--serif);font-size:var(--fs-stem);line-height:1.95;color:var(--ink);
+  margin-bottom:18px;padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.mstem p{margin:0 0 6px}
+
+/* 材料块 */
+.mat{background:var(--card2);border:1px solid var(--line);border-left:3px solid var(--green);
+  border-radius:10px;padding:15px 17px 13px;margin-bottom:13px}
+.mat .mtag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--green);
+  background:var(--green-soft);border-radius:5px;padding:2px 9px;margin-bottom:9px;letter-spacing:.02em}
+.mat .mtext{font-family:var(--serif);font-size:15.5px;line-height:2;color:var(--ink);white-space:pre-wrap;word-break:break-word}
+.mat .mtext p{margin:0 0 8px}
+.mat .mtext p:last-child{margin-bottom:0}
+/* 出处行 */
+.mat .msrc{display:block;margin-top:8px;font-size:13px;color:var(--ink4);text-align:right;font-style:normal}
+/* 材料内配图 */
+.mat .mimgs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:11px}
+.mat .mimgs img{max-width:100%;max-height:340px;width:auto;height:auto;border-radius:6px;
+  border:1px solid var(--line);background:#fff;object-fit:contain}
+
+/* 题内配图（非材料区） */
+.qimgs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:14px 0}
+.qimgs img{max-width:100%;max-height:400px;width:auto;height:auto;border-radius:6px;
+  border:1px solid var(--line);background:#fff;object-fit:contain}
+
+/* 表格 */
+.passage-table{border-collapse:collapse;margin:12px auto;font-size:13.5px;max-width:100%;
+  font-family:var(--sans);background:#fff}
+.passage-table td,.passage-table th{border:1px solid var(--line2);padding:9px 12px;
+  line-height:1.7;vertical-align:top;word-break:break-word}
+.passage-table td img{max-width:100%;max-height:280px;width:auto;height:auto;display:block;margin:6px auto;border-radius:4px}
+.tblwrap{overflow-x:auto;margin:12px 0}
+
+/* 设问区 */
+.subs{margin-top:18px}
+.sub{display:flex;gap:11px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.sub:last-child{border-bottom:0}
+.sub .sno{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--green);
+  color:#fff;font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  font-variant-numeric:tabular-nums}
+.sub .stx{font-family:var(--serif);font-size:15.5px;line-height:1.9;color:var(--ink);flex:1}
+.sub .stx .score{display:inline-block;font-size:11.5px;color:var(--red);background:var(--red-soft);
+  border-radius:5px;padding:1px 7px;margin-left:6px;font-family:var(--sans);font-weight:600;vertical-align:1px}
+
+/* 作答区：文本框 */
+.ansarea{margin-top:16px}
+.ansarea textarea{width:100%;min-height:170px;border:1px solid var(--line2);border-radius:9px;
+  padding:11px 13px;font-family:var(--serif);font-size:14.5px;line-height:1.85;color:var(--ink);
+  background:var(--card);resize:vertical;outline:none;transition:.15s}
+.ansarea textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+.ansarea textarea::placeholder{color:var(--ink4)}
+.ansarea .alab{font-size:12.5px;color:var(--ink3);margin-bottom:6px;display:flex;align-items:center;gap:6px}
+
+/* 答案区 */
+.mansw{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.mansw .ahd{display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap}
+.mansw .ahd .lb{font-size:12px;font-weight:700;color:#fff;background:var(--green);
+  border-radius:6px;padding:3px 10px}
+.mansw .ahd .rt{font-size:12px;color:var(--ink4)}
+/* 逐问答案 */
+.qans{border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:9px;
+  padding:12px 15px;margin-bottom:10px}
+.qans .qn{font-size:12px;font-weight:700;color:var(--gold);margin-bottom:6px}
+.qans .qt{font-family:var(--serif);font-size:15px;line-height:1.9;color:var(--ink);white-space:pre-wrap}
+/* 解析 */
+.mexp{background:var(--blue-soft);border-left:3px solid var(--blue);border-radius:9px;
+  padding:12px 15px;margin-top:10px}
+.mexp .eh{font-size:12px;font-weight:700;color:var(--blue);display:block;margin-bottom:6px}
+.mexp .eb{font-family:var(--serif);font-size:14.5px;line-height:1.95;color:var(--ink);white-space:pre-wrap}
+
+/* 隐藏答案（未点开时） */
+.masked{filter:blur(5px);user-select:none;pointer-events:none;opacity:.62;transition:.2s}
+
+/* 自评 */
+.selfrate{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.selfrate .rl{font-size:12.5px;color:var(--ink3);align-self:center;margin-right:2px}
+.rtbtn{border:1px solid var(--line2);background:var(--card);border-radius:8px;padding:7px 15px;
+  font-size:13px;color:var(--ink2);cursor:pointer;transition:.15s}
+.rtbtn:hover{border-color:var(--ink3)}
+.rtbtn.on{border-color:var(--green);background:var(--green-soft);color:var(--green);font-weight:600}
+.rtbtn.on.bad{border-color:var(--red);background:var(--red-soft);color:var(--red)}
+
+/* 底部操作条 */
+.mact{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
+
+/* 非选择题未配图说明 */
+.noimg{background:var(--card2);border:1px dashed var(--line2);border-radius:9px;
+  padding:11px 14px;font-size:13px;color:var(--ink3);line-height:1.8;margin:12px 0}
+
+/* 进度条（复用选择题样式，微调） */
+.qzbar{height:3px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.qzbar i{display:block;height:100%;background:var(--green);transition:width .25s}
+
+/* 练习页头部信息 */
+.qzhd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;
+  padding-bottom:11px;border-bottom:1px solid var(--line)}
+.qzhd .prog{font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.qzhd .prog b{color:var(--green);font-size:15px}
+.qzhd .meta{margin-left:auto;font-size:12px;color:var(--ink4);display:flex;gap:10px;flex-wrap:wrap}
+.qzhd .meta i{font-style:normal}
+
+/* handbook 章节 */
+.hb{max-width:900px;margin:0 auto}
+.hbch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;
+  margin-bottom:16px;box-shadow:var(--shadow)}
+.hbch h3{font-family:var(--serif);font-size:21px;margin:0 0 6px;color:var(--ink);
+  display:flex;align-items:baseline;gap:9px}
+.hbch h3 .no{font-size:12px;font-weight:700;color:var(--green);background:var(--green-soft);
+  border-radius:5px;padding:2px 8px;font-family:var(--sans)}
+.hbch .lead{font-size:13.5px;color:var(--ink3);line-height:1.85;margin:0 0 16px}
+.hbch h4{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink);
+  margin:18px 0 8px;padding-left:10px;border-left:3px solid var(--green)}
+.hbch p{font-size:14px;line-height:1.95;color:var(--ink2);margin:0 0 10px}
+.hbch ul,.hbch ol{margin:0 0 12px;padding-left:22px}
+.hbch li{font-size:14px;line-height:1.95;color:var(--ink2);margin-bottom:5px}
+.hbch li b,.hbch p b{color:var(--ink);font-weight:700}
+.hbch .kbd{display:inline-block;background:var(--card2);border:1px solid var(--line2);
+  border-radius:5px;padding:0 6px;font-size:12.5px;font-family:var(--sans);color:var(--ink2)}
+.hbch .tip{background:var(--green-soft);border-left:3px solid var(--green);border-radius:8px;
+  padding:11px 14px;font-size:13.5px;line-height:1.9;color:var(--ink2);margin:12px 0}
+.hbch .warn{background:var(--red-soft);border-left:3px solid var(--red);border-radius:8px;
+  padding:11px 14px;font-size:13.5px;line-height:1.9;color:var(--ink2);margin:12px 0}
+.hbch table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+.hbch table td,.hbch table th{border:1px solid var(--line2);padding:8px 11px;line-height:1.7;
+  vertical-align:top;text-align:left}
+.hbch table th{background:var(--card2);font-weight:700;color:var(--ink)}
+/* 题型模板卡 */
+.tpl{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.tpl .th{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:7px}
+.tpl .th .nm{font-size:15px;font-weight:700;color:var(--ink)}
+.tpl .th .fw{font-size:11.5px;color:var(--green);background:var(--green-soft);border-radius:5px;padding:2px 8px}
+.tpl .th .cnt{font-size:11.5px;color:var(--ink4)}
+.tpl .bid{font-size:13px;color:var(--ink3);margin-bottom:6px}
+.tpl .bod{font-size:13.5px;line-height:1.9;color:var(--ink2)}
+.tpl .bod b{color:var(--ink)}
+
+/* 章节目录 */
+.hbtoc{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:9px;margin:18px 0}
+.hbtoc a{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:9px;padding:11px 13px;font-size:13px;color:var(--ink2);text-decoration:none;transition:.15s}
+.hbtoc a:hover{border-color:var(--green);background:var(--green-soft)}
+.hbtoc a .n{font-size:11.5px;font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+
+@media(max-width:620px){
+  .mcard{padding:18px 15px 16px;border-radius:13px}
+  .mat{padding:12px 13px 11px}
+  .mat .mtext{font-size:14.5px}
+  .sub .stx{font-size:14.5px}
+  .hbch{padding:17px 15px}
+  .hbch h3{font-size:18px}
+  .mat .mimgs img{max-height:240px}
+  .qimgs img{max-height:260px}
+}
+
+/* ===== 首页副标题：修掉 <b> 被压成竖排的问题 =====
+   原样式把 .hero .sub 设成 display:flex，而 <b> 默认 block，
+   于是每个 <b> 变成独立 flex 项目、逐行断开。改为正常段落流。 */
+.hero .sub{display:block;max-width:620px;word-break:normal;overflow-wrap:break-word;
+  line-break:auto;text-align:left}
+.hero .sub b{display:inline;color:var(--ink);font-weight:700;white-space:nowrap}
+/* 首页标题：中文不拆词，但允许整体折行 */
+.hero h1{font-size:44px;word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:900px){ .hero h1{font-size:34px} }
+@media(max-width:620px){ .hero h1{font-size:27px} .hero .sub{max-width:100%} }
+
+
+/* ===================== 打印 / 导出 PDF ===================== */
+@media print{
+  /* 只打印手册 */
+  html,body{background:#fff!important}
+  .topbar,.navs,.hud,.back,.sec .rt button,#page-home,#page-points,#page-quiz,#page-search{display:none!important}
+  .wrap{max-width:none;margin:0;padding:0}
+  .page{display:none!important}
+  #page-handbook{display:block!important}
+  #page-handbook .sec{page-break-after:avoid}
+  /* 屏幕上的操作说明不进 PDF */
+  #page-handbook .ssub{display:none!important}
+  /* 打印时隐藏页面级小标题（章卡自带标题） */
+  #page-handbook .sec .sh{display:none!important}
+  .hb{max-width:none;margin:0}
+  /* 章节卡：去阴影、留边线、避免跨页断章 */
+  .hbch{box-shadow:none;border:1px solid #d8d0ba;border-radius:0;padding:14px 16px;
+    margin:0 0 10px;page-break-inside:auto;break-inside:auto;background:#fff}
+  .hbch h3{page-break-after:avoid;break-after:avoid;font-size:16pt;margin:0 0 4pt}
+  .hbch h4{page-break-after:avoid;break-after:avoid;font-size:12pt;margin:10pt 0 4pt;
+    border-left-color:#2f5a44}
+  .hbch .lead{font-size:10pt;color:#444;margin:0 0 8pt}
+  .hbch p,.hbch li{font-size:10.5pt;line-height:1.75;color:#222}
+  .hbch table{font-size:9.5pt;page-break-inside:avoid;break-inside:avoid}
+  .hbch table td,.hbch table th{padding:4pt 6pt;border-color:#c9c0a8}
+  .hbch table th{background:#f4f1e6!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .tpl{page-break-inside:avoid;break-inside:avoid;border:1px solid #d8d0ba;background:#fbf9f1!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .tpl .bod{font-size:10pt;line-height:1.7}
+  .hbch .tip,.hbch .warn{-webkit-print-color-adjust:exact;print-color-adjust:exact;
+    page-break-inside:avoid;break-inside:avoid;border:1px solid #d8d0ba}
+  .hbtoc{display:none!important}
+  .stats{grid-template-columns:repeat(4,1fr);gap:6pt}
+  .st{border:1px solid #d8d0ba;padding:6pt 8pt}
+  .st .n{font-size:14pt}
+  .st .l{font-size:9pt}
+  /* 页眉页脚 */
+  @page{size:A4;margin:14mm 13mm}
+  a{color:inherit;text-decoration:none}
+}
+/* 打印前的屏幕提示 */
+.pdfhint{background:var(--gold-soft);border:1px solid var(--line2);border-left:3px solid var(--gold);
+  border-radius:9px;padding:11px 14px;font-size:13px;line-height:1.9;color:var(--ink2);margin:0 0 16px}
+
+
+/* 考点卡片：紧凑版（避免内容少时撑出大片空白） */
+.mode.mini{padding:13px 15px!important;min-height:0!important;display:flex;
+  flex-direction:column;gap:7px;justify-content:flex-start}
+.mode.mini .ser{display:none}
+.mode.mini .idx{display:none}
+.mode.mini h3{font-size:14.5px!important;margin:0!important;line-height:1.5;
+  font-family:var(--sans);font-weight:700;color:var(--ink)}
+.mode.mini .mt{margin:0}
+.mode.mini .mt i{font-size:12px;background:var(--gold-soft);color:var(--gold);
+  border-radius:5px;padding:1px 7px}
+.mode.mini .go{display:none}
+.mode.mini:hover{border-color:var(--green);background:var(--green-soft)}
+
+
+/* ===================== 本轮改动 ===================== */
+
+/* ① 全站字体统一为黑体（默认无衬线） */
+body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
+.mode h3,.mode p,.lr .lt,.rk .t,.hbch h3,.hbch h4,.hbch p,.hbch li{
+  font-family:var(--sans) !important;
+}
+.hero h1,.sh h2,.sec h2{font-family:var(--sans) !important;font-weight:700}
+
+/* ② 来源行（学选择题题库） */
+.srcfoot{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);
+  font-size:12px;color:var(--ink4);line-height:1.8;word-break:break-all}
+
+/* ③ 答案 + 该问解析配对成块 */
+.qblock{margin-bottom:12px}
+.qblock:last-child{margin-bottom:0}
+.qblock .qans{margin-bottom:8px}
+.qblock .mexp{margin-top:0}
+
+/* ④ 下一题按钮靠最右 */
+.mact{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+/* 下一题固定在最右：让 btnNext 排到最后，其余元素靠左 */
+.mact{align-items:center}
+.mact #btnNext{order:99;margin-left:auto}
+.mact #btnPrev{order:1}
+.mact #btnMark{order:2}
+.mact .qt{order:3;margin-left:4px}
+@media(max-width:620px){ .mact #btnNext{margin-left:0;width:100%;justify-content:center} }
+
+/* ⑤ 单元导航更醒目（首页 + 按课时页） */
+.ub{border:1px solid var(--line2);border-radius:12px;overflow:hidden;margin-bottom:11px;
+  background:var(--card);box-shadow:0 1px 2px rgba(60,50,35,.05)}
+.ub .uh{display:flex;align-items:center;gap:12px;width:100%;padding:15px 18px;text-align:left;
+  background:linear-gradient(180deg,#fbf9f0,#f6f2e4);border-left:4px solid var(--green);
+  transition:.15s;cursor:pointer}
+.ub .uh:hover{background:linear-gradient(180deg,#f6f3e6,#efe9d6)}
+.ub .ui{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ub .ui b{font-size:15.5px;color:var(--green);font-weight:700;letter-spacing:.01em}
+.ub .ui span{font-size:12.5px;color:var(--ink2);line-height:1.5}
+.ub .uc{font-size:12px;color:var(--ink3);background:var(--card2);border:1px solid var(--line);
+  border-radius:7px;padding:3px 9px;white-space:nowrap}
+.ub .uc b{color:var(--green);font-size:14px;font-variant-numeric:tabular-nums}
+.ub .expbtn{font-size:12px;color:var(--ink3);display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ub .car{transition:.2s}
+.ub.open .car{transform:rotate(180deg)}
+.ub .ls{display:none;padding:4px 8px 8px}
+.ub.open .ls{display:block}
+/* 课时行更清晰 */
+.ub .lr{display:flex;align-items:center;gap:11px;width:100%;padding:10px 12px;text-align:left;
+  border-radius:8px;transition:.13s;border-bottom:1px solid #f2ecdb}
+.ub .lr:last-child{border-bottom:none}
+.ub .lr:hover{background:var(--green-soft)}
+.ub .lr .ln{font-size:12px;font-weight:700;color:var(--green);background:var(--green-soft);
+  border-radius:5px;padding:2px 8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ub .lr .lt{flex:1;min-width:0;font-size:14px;color:var(--ink)}
+.ub .lr .lc{font-size:12px;color:var(--ink4);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* 表格横向滚动更明显 */
+.tblwrap{overflow-x:auto;margin:14px 0;border-radius:8px}
+.passage-table{min-width:0}
+
+/* 打印：来源行保留 */
+@media print{
+  .srcfoot{border-top:1px solid #ddd;color:#666}
+}
+
+
+/* ===== 移动端：导航常驻（修复"只剩当前项"） ===== */
+@media(max-width:760px){
+  .navs{display:flex;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .navs .nv{display:inline-flex!important;padding:7px 11px;font-size:12.5px;white-space:nowrap}
+  .navs .nv svg{display:none}
+  .hud{display:none}
+  /* 首屏：封面不再与标题抢宽度 */
+  .hero{grid-template-columns:1fr!important;gap:16px}
+  .hero .cw{display:none}
+  .hero h1{font-size:30px!important;line-height:1.3}
+  .hero .sub{font-size:13.5px;line-height:1.8}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+</style>
+<style>
+/* ===== 非选择题题库 · 在选择题题库设计系统之上的扩展 ===== */
+
+/* 非选择题卡片 */
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:26px 28px 22px;margin-bottom:16px}
+.mhead{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:14px}
+.mhead .qid{margin-left:auto;font-size:12px;color:var(--ink4);border:1px solid var(--line);
+  border-radius:7px;padding:3px 8px;display:inline-flex;align-items:center;gap:4px;cursor:pointer;
+  background:var(--card2);font-variant-numeric:tabular-nums}
+.mhead .qid:hover{border-color:var(--line2);color:var(--ink2)}
+
+/* 题干引入语 */
+.mstem{font-family:var(--serif);font-size:var(--fs-stem);line-height:1.95;color:var(--ink);
+  margin-bottom:18px;padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.mstem p{margin:0 0 6px}
+
+/* 材料块 */
+.mat{background:var(--card2);border:1px solid var(--line);border-left:3px solid var(--green);
+  border-radius:10px;padding:15px 17px 13px;margin-bottom:13px}
+.mat .mtag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--green);
+  background:var(--green-soft);border-radius:5px;padding:2px 9px;margin-bottom:9px;letter-spacing:.02em}
+.mat .mtext{font-family:var(--serif);font-size:15.5px;line-height:2;color:var(--ink);white-space:pre-wrap;word-break:break-word}
+.mat .mtext p{margin:0 0 8px}
+.mat .mtext p:last-child{margin-bottom:0}
+/* 出处行 */
+.mat .msrc{display:block;margin-top:8px;font-size:13px;color:var(--ink4);text-align:right;font-style:normal}
+/* 材料内配图 */
+.mat .mimgs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:11px}
+.mat .mimgs img{max-width:100%;max-height:340px;width:auto;height:auto;border-radius:6px;
+  border:1px solid var(--line);background:#fff;object-fit:contain}
+
+/* 题内配图（非材料区） */
+.qimgs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:14px 0}
+.qimgs img{max-width:100%;max-height:400px;width:auto;height:auto;border-radius:6px;
+  border:1px solid var(--line);background:#fff;object-fit:contain}
+
+/* 表格 */
+.passage-table{border-collapse:collapse;margin:12px auto;font-size:13.5px;max-width:100%;
+  font-family:var(--sans);background:#fff}
+.passage-table td,.passage-table th{border:1px solid var(--line2);padding:9px 12px;
+  line-height:1.7;vertical-align:top;word-break:break-word}
+.passage-table td img{max-width:100%;max-height:280px;width:auto;height:auto;display:block;margin:6px auto;border-radius:4px}
+.tblwrap{overflow-x:auto;margin:12px 0}
+
+/* 设问区 */
+.subs{margin-top:18px}
+.sub{display:flex;gap:11px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.sub:last-child{border-bottom:0}
+.sub .sno{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--green);
+  color:#fff;font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  font-variant-numeric:tabular-nums}
+.sub .stx{font-family:var(--serif);font-size:15.5px;line-height:1.9;color:var(--ink);flex:1}
+.sub .stx .score{display:inline-block;font-size:11.5px;color:var(--red);background:var(--red-soft);
+  border-radius:5px;padding:1px 7px;margin-left:6px;font-family:var(--sans);font-weight:600;vertical-align:1px}
+
+/* 作答区：文本框 */
+.ansarea{margin-top:16px}
+.ansarea textarea{width:100%;min-height:170px;border:1px solid var(--line2);border-radius:9px;
+  padding:11px 13px;font-family:var(--serif);font-size:14.5px;line-height:1.85;color:var(--ink);
+  background:var(--card);resize:vertical;outline:none;transition:.15s}
+.ansarea textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+.ansarea textarea::placeholder{color:var(--ink4)}
+.ansarea .alab{font-size:12.5px;color:var(--ink3);margin-bottom:6px;display:flex;align-items:center;gap:6px}
+
+/* 答案区 */
+.mansw{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.mansw .ahd{display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap}
+.mansw .ahd .lb{font-size:12px;font-weight:700;color:#fff;background:var(--green);
+  border-radius:6px;padding:3px 10px}
+.mansw .ahd .rt{font-size:12px;color:var(--ink4)}
+/* 逐问答案 */
+.qans{border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:9px;
+  padding:12px 15px;margin-bottom:10px}
+.qans .qn{font-size:12px;font-weight:700;color:var(--gold);margin-bottom:6px}
+.qans .qt{font-family:var(--serif);font-size:15px;line-height:1.9;color:var(--ink);white-space:pre-wrap}
+/* 解析 */
+.mexp{background:var(--blue-soft);border-left:3px solid var(--blue);border-radius:9px;
+  padding:12px 15px;margin-top:10px}
+.mexp .eh{font-size:12px;font-weight:700;color:var(--blue);display:block;margin-bottom:6px}
+.mexp .eb{font-family:var(--serif);font-size:14.5px;line-height:1.95;color:var(--ink);white-space:pre-wrap}
+
+/* 隐藏答案（未点开时） */
+.masked{filter:blur(5px);user-select:none;pointer-events:none;opacity:.62;transition:.2s}
+
+/* 自评 */
+.selfrate{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.selfrate .rl{font-size:12.5px;color:var(--ink3);align-self:center;margin-right:2px}
+.rtbtn{border:1px solid var(--line2);background:var(--card);border-radius:8px;padding:7px 15px;
+  font-size:13px;color:var(--ink2);cursor:pointer;transition:.15s}
+.rtbtn:hover{border-color:var(--ink3)}
+.rtbtn.on{border-color:var(--green);background:var(--green-soft);color:var(--green);font-weight:600}
+.rtbtn.on.bad{border-color:var(--red);background:var(--red-soft);color:var(--red)}
+
+/* 底部操作条 */
+.mact{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
+
+/* 非选择题未配图说明 */
+.noimg{background:var(--card2);border:1px dashed var(--line2);border-radius:9px;
+  padding:11px 14px;font-size:13px;color:var(--ink3);line-height:1.8;margin:12px 0}
+
+/* 进度条（复用选择题样式，微调） */
+.qzbar{height:3px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.qzbar i{display:block;height:100%;background:var(--green);transition:width .25s}
+
+/* 练习页头部信息 */
+.qzhd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;
+  padding-bottom:11px;border-bottom:1px solid var(--line)}
+.qzhd .prog{font-size:13px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.qzhd .prog b{color:var(--green);font-size:15px}
+.qzhd .meta{margin-left:auto;font-size:12px;color:var(--ink4);display:flex;gap:10px;flex-wrap:wrap}
+.qzhd .meta i{font-style:normal}
+
+/* handbook 章节 */
+.hb{max-width:900px;margin:0 auto}
+.hbch{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;
+  margin-bottom:16px;box-shadow:var(--shadow)}
+.hbch h3{font-family:var(--serif);font-size:21px;margin:0 0 6px;color:var(--ink);
+  display:flex;align-items:baseline;gap:9px}
+.hbch h3 .no{font-size:12px;font-weight:700;color:var(--green);background:var(--green-soft);
+  border-radius:5px;padding:2px 8px;font-family:var(--sans)}
+.hbch .lead{font-size:13.5px;color:var(--ink3);line-height:1.85;margin:0 0 16px}
+.hbch h4{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink);
+  margin:18px 0 8px;padding-left:10px;border-left:3px solid var(--green)}
+.hbch p{font-size:14px;line-height:1.95;color:var(--ink2);margin:0 0 10px}
+.hbch ul,.hbch ol{margin:0 0 12px;padding-left:22px}
+.hbch li{font-size:14px;line-height:1.95;color:var(--ink2);margin-bottom:5px}
+.hbch li b,.hbch p b{color:var(--ink);font-weight:700}
+.hbch .kbd{display:inline-block;background:var(--card2);border:1px solid var(--line2);
+  border-radius:5px;padding:0 6px;font-size:12.5px;font-family:var(--sans);color:var(--ink2)}
+.hbch .tip{background:var(--green-soft);border-left:3px solid var(--green);border-radius:8px;
+  padding:11px 14px;font-size:13.5px;line-height:1.9;color:var(--ink2);margin:12px 0}
+.hbch .warn{background:var(--red-soft);border-left:3px solid var(--red);border-radius:8px;
+  padding:11px 14px;font-size:13.5px;line-height:1.9;color:var(--ink2);margin:12px 0}
+.hbch table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+.hbch table td,.hbch table th{border:1px solid var(--line2);padding:8px 11px;line-height:1.7;
+  vertical-align:top;text-align:left}
+.hbch table th{background:var(--card2);font-weight:700;color:var(--ink)}
+/* 题型模板卡 */
+.tpl{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.tpl .th{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:7px}
+.tpl .th .nm{font-size:15px;font-weight:700;color:var(--ink)}
+.tpl .th .fw{font-size:11.5px;color:var(--green);background:var(--green-soft);border-radius:5px;padding:2px 8px}
+.tpl .th .cnt{font-size:11.5px;color:var(--ink4)}
+.tpl .bid{font-size:13px;color:var(--ink3);margin-bottom:6px}
+.tpl .bod{font-size:13.5px;line-height:1.9;color:var(--ink2)}
+.tpl .bod b{color:var(--ink)}
+
+/* 章节目录 */
+.hbtoc{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:9px;margin:18px 0}
+.hbtoc a{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);
+  border-radius:9px;padding:11px 13px;font-size:13px;color:var(--ink2);text-decoration:none;transition:.15s}
+.hbtoc a:hover{border-color:var(--green);background:var(--green-soft)}
+.hbtoc a .n{font-size:11.5px;font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+
+@media(max-width:620px){
+  .mcard{padding:18px 15px 16px;border-radius:13px}
+  .mat{padding:12px 13px 11px}
+  .mat .mtext{font-size:14.5px}
+  .sub .stx{font-size:14.5px}
+  .hbch{padding:17px 15px}
+  .hbch h3{font-size:18px}
+  .mat .mimgs img{max-height:240px}
+  .qimgs img{max-height:260px}
+}
+
+/* ===== 首页副标题：修掉 <b> 被压成竖排的问题 =====
+   原样式把 .hero .sub 设成 display:flex，而 <b> 默认 block，
+   于是每个 <b> 变成独立 flex 项目、逐行断开。改为正常段落流。 */
+.hero .sub{display:block;max-width:620px;word-break:normal;overflow-wrap:break-word;
+  line-break:auto;text-align:left}
+.hero .sub b{display:inline;color:var(--ink);font-weight:700;white-space:nowrap}
+/* 首页标题：中文不拆词，但允许整体折行 */
+.hero h1{font-size:44px;word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:900px){ .hero h1{font-size:34px} }
+@media(max-width:620px){ .hero h1{font-size:27px} .hero .sub{max-width:100%} }
+
+
+/* ===================== 打印 / 导出 PDF ===================== */
+@media print{
+  /* 只打印手册 */
+  html,body{background:#fff!important}
+  .topbar,.navs,.hud,.back,.sec .rt button,#page-home,#page-points,#page-quiz,#page-search{display:none!important}
+  .wrap{max-width:none;margin:0;padding:0}
+  .page{display:none!important}
+  #page-handbook{display:block!important}
+  #page-handbook .sec{page-break-after:avoid}
+  /* 屏幕上的操作说明不进 PDF */
+  #page-handbook .ssub{display:none!important}
+  /* 打印时隐藏页面级小标题（章卡自带标题） */
+  #page-handbook .sec .sh{display:none!important}
+  .hb{max-width:none;margin:0}
+  /* 章节卡：去阴影、留边线、避免跨页断章 */
+  .hbch{box-shadow:none;border:1px solid #d8d0ba;border-radius:0;padding:14px 16px;
+    margin:0 0 10px;page-break-inside:auto;break-inside:auto;background:#fff}
+  .hbch h3{page-break-after:avoid;break-after:avoid;font-size:16pt;margin:0 0 4pt}
+  .hbch h4{page-break-after:avoid;break-after:avoid;font-size:12pt;margin:10pt 0 4pt;
+    border-left-color:#2f5a44}
+  .hbch .lead{font-size:10pt;color:#444;margin:0 0 8pt}
+  .hbch p,.hbch li{font-size:10.5pt;line-height:1.75;color:#222}
+  .hbch table{font-size:9.5pt;page-break-inside:avoid;break-inside:avoid}
+  .hbch table td,.hbch table th{padding:4pt 6pt;border-color:#c9c0a8}
+  .hbch table th{background:#f4f1e6!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .tpl{page-break-inside:avoid;break-inside:avoid;border:1px solid #d8d0ba;background:#fbf9f1!important;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .tpl .bod{font-size:10pt;line-height:1.7}
+  .hbch .tip,.hbch .warn{-webkit-print-color-adjust:exact;print-color-adjust:exact;
+    page-break-inside:avoid;break-inside:avoid;border:1px solid #d8d0ba}
+  .hbtoc{display:none!important}
+  .stats{grid-template-columns:repeat(4,1fr);gap:6pt}
+  .st{border:1px solid #d8d0ba;padding:6pt 8pt}
+  .st .n{font-size:14pt}
+  .st .l{font-size:9pt}
+  /* 页眉页脚 */
+  @page{size:A4;margin:14mm 13mm}
+  a{color:inherit;text-decoration:none}
+}
+/* 打印前的屏幕提示 */
+.pdfhint{background:var(--gold-soft);border:1px solid var(--line2);border-left:3px solid var(--gold);
+  border-radius:9px;padding:11px 14px;font-size:13px;line-height:1.9;color:var(--ink2);margin:0 0 16px}
+
+
+/* 考点卡片：紧凑版（避免内容少时撑出大片空白） */
+.mode.mini{padding:13px 15px!important;min-height:0!important;display:flex;
+  flex-direction:column;gap:7px;justify-content:flex-start}
+.mode.mini .ser{display:none}
+.mode.mini .idx{display:none}
+.mode.mini h3{font-size:14.5px!important;margin:0!important;line-height:1.5;
+  font-family:var(--sans);font-weight:700;color:var(--ink)}
+.mode.mini .mt{margin:0}
+.mode.mini .mt i{font-size:12px;background:var(--gold-soft);color:var(--gold);
+  border-radius:5px;padding:1px 7px}
+.mode.mini .go{display:none}
+.mode.mini:hover{border-color:var(--green);background:var(--green-soft)}
+
+
+/* ===================== 本轮改动 ===================== */
+
+/* ① 全站字体统一为黑体（默认无衬线） */
+body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
+.mode h3,.mode p,.lr .lt,.rk .t,.hbch h3,.hbch h4,.hbch p,.hbch li{
+  font-family:var(--sans) !important;
+}
+.hero h1,.sh h2,.sec h2{font-family:var(--sans) !important;font-weight:700}
+
+/* ② 来源行（学选择题题库） */
+.srcfoot{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);
+  font-size:12px;color:var(--ink4);line-height:1.8;word-break:break-all}
+
+/* ③ 答案 + 该问解析配对成块 */
+.qblock{margin-bottom:12px}
+.qblock:last-child{margin-bottom:0}
+.qblock .qans{margin-bottom:8px}
+.qblock .mexp{margin-top:0}
+
+/* ④ 下一题按钮靠最右 */
+.mact{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+/* 下一题固定在最右：让 btnNext 排到最后，其余元素靠左 */
+.mact{align-items:center}
+.mact #btnNext{order:99;margin-left:auto}
+.mact #btnPrev{order:1}
+.mact #btnMark{order:2}
+.mact .qt{order:3;margin-left:4px}
+@media(max-width:620px){ .mact #btnNext{margin-left:0;width:100%;justify-content:center} }
+
+/* ⑤ 单元导航更醒目（首页 + 按课时页） */
+.ub{border:1px solid var(--line2);border-radius:12px;overflow:hidden;margin-bottom:11px;
+  background:var(--card);box-shadow:0 1px 2px rgba(60,50,35,.05)}
+.ub .uh{display:flex;align-items:center;gap:12px;width:100%;padding:15px 18px;text-align:left;
+  background:linear-gradient(180deg,#fbf9f0,#f6f2e4);border-left:4px solid var(--green);
+  transition:.15s;cursor:pointer}
+.ub .uh:hover{background:linear-gradient(180deg,#f6f3e6,#efe9d6)}
+.ub .ui{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ub .ui b{font-size:15.5px;color:var(--green);font-weight:700;letter-spacing:.01em}
+.ub .ui span{font-size:12.5px;color:var(--ink2);line-height:1.5}
+.ub .uc{font-size:12px;color:var(--ink3);background:var(--card2);border:1px solid var(--line);
+  border-radius:7px;padding:3px 9px;white-space:nowrap}
+.ub .uc b{color:var(--green);font-size:14px;font-variant-numeric:tabular-nums}
+.ub .expbtn{font-size:12px;color:var(--ink3);display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ub .car{transition:.2s}
+.ub.open .car{transform:rotate(180deg)}
+.ub .ls{display:none;padding:4px 8px 8px}
+.ub.open .ls{display:block}
+/* 课时行更清晰 */
+.ub .lr{display:flex;align-items:center;gap:11px;width:100%;padding:10px 12px;text-align:left;
+  border-radius:8px;transition:.13s;border-bottom:1px solid #f2ecdb}
+.ub .lr:last-child{border-bottom:none}
+.ub .lr:hover{background:var(--green-soft)}
+.ub .lr .ln{font-size:12px;font-weight:700;color:var(--green);background:var(--green-soft);
+  border-radius:5px;padding:2px 8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ub .lr .lt{flex:1;min-width:0;font-size:14px;color:var(--ink)}
+.ub .lr .lc{font-size:12px;color:var(--ink4);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* 表格横向滚动更明显 */
+.tblwrap{overflow-x:auto;margin:14px 0;border-radius:8px}
+.passage-table{min-width:0}
+
+/* 打印：来源行保留 */
+@media print{
+  .srcfoot{border-top:1px solid #ddd;color:#666}
+}
+
+
+/* ===== 移动端：导航常驻（修复"只剩当前项"） ===== */
+@media(max-width:760px){
+  .navs{display:flex;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .navs .nv{display:inline-flex!important;padding:7px 11px;font-size:12.5px;white-space:nowrap}
+  .navs .nv svg{display:none}
+  .hud{display:none}
+  /* 首屏：封面不再与标题抢宽度 */
+  .hero{grid-template-columns:1fr!important;gap:16px}
+  .hero .cw{display:none}
+  .hero h1{font-size:30px!important;line-height:1.3}
+  .hero .sub{font-size:13.5px;line-height:1.8}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+
+/* ===== 本轮：路由 / 结算 / 放大 / 懒加载 ===== */
+
+/* 载入遮罩 */
+.loading{position:fixed;inset:0;z-index:120;display:none;place-items:center;
+  background:rgba(243,240,230,.86);backdrop-filter:blur(3px)}
+.loading.on{display:grid}
+.ldbox{display:flex;align-items:center;gap:11px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:15px 20px;box-shadow:var(--shadow);font-size:13.5px;color:var(--ink2)}
+.ldspin{width:16px;height:16px;border-radius:50%;border:2px solid var(--line2);
+  border-top-color:var(--green);animation:lds .7s linear infinite}
+@keyframes lds{to{transform:rotate(360deg)}}
+
+/* 轻提示 */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,14px);z-index:130;
+  background:var(--ink);color:#fff;font-size:13px;line-height:1.6;border-radius:10px;
+  padding:9px 18px;opacity:0;pointer-events:none;transition:.22s;max-width:86vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* 练习页上一题/下一题：下一题固定最右（沿用原规则，pointer 更明确） */
+.page#page-quiz .back{margin-bottom:10px}
+.page#page-quiz .back.simback{margin-left:16px;color:var(--blue);font-weight:600}
+.page#page-quiz .back.simback:hover{color:var(--green)}
+
+/* ===== 结算页 ===== */
+.resself{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px;
+  background:var(--card);border:1px solid var(--line);border-radius:11px;padding:11px 14px}
+.resself .rsl{font-size:12.5px;color:var(--ink3);margin-right:2px}
+.rsc{font-size:12px;border-radius:6px;padding:2px 9px;line-height:1.7;white-space:nowrap;
+  background:var(--card2);color:var(--ink2);border:1px solid var(--line)}
+.rsc.ok{background:var(--green-soft);color:var(--green);border-color:transparent;font-weight:600}
+.rsc.mid{background:var(--gold-soft);color:var(--gold);border-color:transparent;font-weight:600}
+.rsc.bad{background:var(--red-soft);color:var(--red);border-color:transparent;font-weight:600}
+.rsc.non{color:var(--ink4)}
+.rsc.mk{background:var(--blue-soft);color:var(--blue);border-color:transparent;font-weight:600}
+.resact{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.reslist{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.resrow{width:100%;align-items:center;border-bottom:1px solid var(--line);border-radius:0;
+  padding:10px 14px;background:none;margin:0}
+.resrow:last-child{border-bottom:none}
+.resrow:hover{background:var(--green-soft)}
+.resrow .ln{font-size:11.5px;color:var(--ink4);width:24px;flex:0 0 24px;font-variant-numeric:tabular-nums}
+.resrow .lt{flex:1;min-width:0;font-size:13.5px;color:var(--ink);text-align:left}
+.resmk{font-style:normal;font-size:11px;color:var(--blue);background:var(--blue-soft);
+  border-radius:4px;padding:1px 6px;margin-left:4px}
+
+/* ===== 图片放大 ===== */
+.lightbox{position:fixed;inset:0;z-index:200;display:none}
+.lightbox.on{display:block}
+.lbbg{position:absolute;inset:0;background:rgba(16,18,16,.88);backdrop-filter:blur(2px)}
+.lbfig{position:absolute;inset:0;margin:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:12px;padding:52px 64px 34px;pointer-events:none}
+.lbfig img{max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;
+  border-radius:8px;background:#fff;box-shadow:0 24px 60px -20px rgba(0,0,0,.7);
+  object-fit:contain;pointer-events:auto}
+.lbfig figcaption{display:flex;gap:14px;align-items:center;font-size:12.5px;color:rgba(255,255,255,.72);
+  font-variant-numeric:tabular-nums}
+.lbx{position:absolute;top:16px;right:18px;width:38px;height:38px;border-radius:50%;
+  background:rgba(255,255,255,.14);color:#fff;font-size:16px;line-height:1;display:grid;place-items:center;
+  transition:.15s;z-index:2}
+.lbx:hover{background:rgba(255,255,255,.26)}
+.lbn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:64px;border-radius:10px;
+  background:rgba(255,255,255,.12);color:#fff;font-size:26px;line-height:1;display:grid;place-items:center;
+  transition:.15s;z-index:2}
+.lbn:hover{background:rgba(255,255,255,.24)}
+.lbleft{left:18px}
+.lbright{right:18px}
+.tblwrap img,.mimgs img,.qimgs img{cursor:zoom-in}
+
+@media(max-width:620px){
+  .lbfig{padding:56px 16px 30px}
+  .lbn{width:34px;height:52px;font-size:22px}
+  .lbleft{left:6px}.lbright{right:6px}
+  .lbx{top:10px;right:10px}
+  .resrow .lc .rsc{font-size:11px;padding:1px 7px}
+}
+
+/* ===== 相似题标注 ===== */
+.simbox{margin-top:16px;background:var(--blue-soft);border:1px solid #cfdcec;
+  border-left:3px solid var(--blue);border-radius:10px;padding:12px 15px 13px}
+.simhd{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:9px}
+.simtag{font-size:11.5px;font-weight:700;color:#fff;background:var(--blue);
+  border-radius:5px;padding:2px 9px;letter-spacing:.02em}
+.simtip{font-size:12px;color:var(--ink3)}
+.simcnt{margin-left:auto;font-size:11.5px;color:var(--blue);font-weight:600}
+.simrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.simlb,.simlb2{font-size:12px;color:var(--ink3)}
+.simlb2{color:var(--ink4)}
+.simgo{display:inline-flex;align-items:center;gap:6px;background:var(--card);
+  border:1px solid var(--line2);border-radius:7px;padding:5px 11px;font-size:12.5px;
+  color:var(--ink);transition:.15s;text-align:left}
+.simgo:hover{border-color:var(--blue);color:var(--blue);background:#fff}
+.simlist{display:flex;flex-direction:column;gap:6px}
+.simitem{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%;
+  background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;
+  font-size:12.5px;color:var(--ink);transition:.15s;text-align:left}
+.simitem:hover{border-color:var(--blue);background:#fff}
+.simpp{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.simnn{color:var(--ink3);font-size:12px;white-space:nowrap}
+.simqid{font-size:11px;color:var(--ink4);background:var(--card2);border:1px solid var(--line);
+  border-radius:5px;padding:1px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.simpct{font-size:11px;background:var(--blue-soft);color:var(--blue);
+  border-radius:5px;padding:1px 7px;white-space:nowrap;font-weight:600}
+.simpct.mid{background:var(--gold-soft);color:var(--gold)}
+.simpct.low{background:var(--card2);color:var(--ink3);font-weight:500}
+
+/* ===== 随机练习：下一组 ===== */
+.resnext{display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  background:linear-gradient(150deg,#fdfbf4,#eef5ef);border:1px solid #cfe1d5;
+  border-radius:12px;padding:15px 18px;margin-top:16px}
+.resnext .rnbox{display:flex;flex-direction:column;gap:2px;flex:1;min-width:180px}
+.resnext .rnbox b{font-size:15px;color:var(--ink)}
+.resnext .rnbox span{font-size:12.5px;color:var(--ink3);line-height:1.7}
+.resnext .rnbtn{flex:0 0 auto}
+@media(max-width:620px){
+  .resnext{flex-direction:column;align-items:stretch}
+  .resnext .rnbtn{width:100%;justify-content:center}
+  .simpp{white-space:normal}
+}
+
+/* 表格空单元格：显式提示这是"待填写"，避免看起来像白框 */
+.passage-table td:empty::before{content:"—";color:#cfc7b4}
+.passage-table td{min-width:34px}
+
+/* 材料块内的任务/探究标题：单独成行、加色条，和材料正文拉开层级 */
+.mat .mtext p:first-child{position:relative}
+.mat .mtext p:only-child,
+.mat .mtext p:first-child:has(+ p){}
+/* 用属性选择器给"【…】"开头的段落加样式（JS 里已包成 <p>） */
+.mat .mtext p[data-tag="1"],
+.mat .mtext p.tagline{
+  font-weight:700;color:var(--green);font-size:14.5px;
+  border-left:3px solid var(--green);padding-left:9px;
+  margin:0 0 8px;background:var(--green-soft);border-radius:0 6px 6px 0;
+  padding-top:4px;padding-bottom:4px;
+}
+
+/* ===== 单元导航：改成明显的卡片式标签 ===== */
+.filters{display:grid!important;grid-template-columns:repeat(4,1fr);gap:9px;margin:16px 0 6px}
+.fb{position:relative;display:flex;flex-direction:column;gap:2px;align-items:flex-start;
+  background:var(--card);border:1px solid var(--line2);border-radius:11px;
+  padding:11px 13px 10px;text-align:left;transition:.15s;cursor:pointer;
+  font-size:13px;color:var(--ink2);line-height:1.35}
+.fb:hover{border-color:var(--green);background:var(--green-soft);transform:translateY(-1px)}
+.fb.on{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 2px 10px -4px rgba(47,90,68,.5)}
+.fb.on::after{content:"";position:absolute;left:13px;bottom:6px;width:16px;height:2px;
+  background:rgba(255,255,255,.55);border-radius:2px}
+.fb em{font-style:normal;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;
+  color:var(--ink);letter-spacing:-.02em}
+.fb.on em{color:#fff}
+.fb em::after{content:" 组";font-size:11px;font-weight:500;color:var(--ink4);letter-spacing:0}
+.fb.on em::after{color:rgba(255,255,255,.7)}
+@media(max-width:760px){
+  .filters{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===== 移动端顶栏：品牌与导航分两行，避免重叠 ===== */
+@media(max-width:760px){
+  .tbin{flex-wrap:wrap;padding:8px 14px 6px;gap:6px;row-gap:4px}
+  .logo{width:26px;height:26px;flex:0 0 26px}
+  .logo svg{width:15px;height:15px}
+  .brand{flex:1 1 auto;min-width:0}
+  .brand b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  .brand .city{font-size:10.5px;padding:1px 5px}
+  .brand span{display:none}
+  /* 导航独占第二行，可横滑 */
+  .navs{flex:1 1 100%;margin-left:0;order:9;
+    display:flex!important;gap:4px;overflow-x:auto;-webkit-overflow-scrolling:touch;
+    padding:2px 0 3px;border-top:1px solid var(--line);margin-top:2px}
+  .navs .nv{display:inline-flex!important;padding:6px 12px;font-size:12.5px;
+    white-space:nowrap;border-radius:8px;flex:0 0 auto}
+  .navs::-webkit-scrollbar{display:none}
+}
+
+/* ===== 得分点批改（学生确认制） ===== */
+.gradebox{display:none;margin-top:14px;padding:14px 16px;border:1px solid var(--line2);
+  border-radius:12px;background:var(--card)}
+.gradebox.on{display:block}
+.gradebox .ghd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.gradebox .ghd>b{font-size:13.5px;color:var(--ink)}
+.gradebox .gpct{font-size:22px;font-weight:800;color:var(--green);line-height:1}
+.gradebox .gpct.mid{color:#a5761f}
+.gradebox .gpct.bad{color:var(--red)}
+.gradebox .gpct small{font-size:12px;font-weight:500;margin-left:2px}
+.gradebox .gsub{font-size:12px;color:var(--ink3)}
+.gradebox .gclose{margin-left:auto;border:none;background:none;color:var(--ink4);
+  font-size:12px;cursor:pointer;padding:4px 6px}
+.gradebox .gtip{font-size:11.5px;color:var(--ink4);margin:9px 0 4px}
+.gradebox .ggroup{display:flex;gap:9px;align-items:flex-start;margin-top:9px}
+.gradebox .gno{flex:0 0 auto;font-size:11.5px;color:var(--ink3);background:var(--green-soft);
+  color:var(--green);border-radius:6px;padding:3px 7px;margin-top:2px;white-space:nowrap}
+.gradebox .gpts{display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0}
+.gradebox .gpt{border:1px solid var(--line2);background:#faf8f2;border-radius:7px;
+  padding:5px 9px;font-size:12px;line-height:1.5;color:var(--ink2);cursor:pointer;
+  text-align:left;transition:.15s}
+.gradebox .gpt:hover{border-color:var(--ink3)}
+.gradebox .gpt i{font-style:normal;color:var(--ink4);margin-right:5px}
+.gradebox .gpt em{font-style:normal;color:var(--ink3)}
+.gradebox .gpt.on{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.gradebox .gpt.on i{color:var(--green)}
+.gradebox .gfoot{display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+  margin-top:13px;padding-top:11px;border-top:1px dashed var(--line)}
+.gradebox .gnote{font-size:11px;color:var(--ink4)}
+@media(max-width:760px){
+  .gradebox{padding:12px}
+  .gradebox .ggroup{flex-direction:column;gap:4px}
+  .gradebox .gpct{font-size:19px}
+}
+.resself.scoreline{margin-top:-4px}
+.resself .rsc.ok{color:var(--green);font-weight:600}
+
+/* ===== 移动端作答体验：输入框够大、字号不触发 iOS 缩放 ===== */
+@media(max-width:760px){
+  .ansarea{margin-top:14px}
+  .ansarea textarea{min-height:200px;font-size:16px;line-height:1.9;padding:12px 13px}
+  .ansarea .alab{font-size:13px;line-height:1.6;margin-bottom:8px}
+  .mansw .ahd .btn.sm{padding:10px 14px;font-size:13.5px}
+}
+
+/* ===== 作答模块重做：标题醒目 + 批改按钮归位到输入框下方 ===== */
+.ansarea{margin-top:18px;border:1px solid var(--line2);border-radius:14px;
+  background:var(--card);padding:16px 17px 15px;box-shadow:0 1px 3px rgba(60,50,35,.05)}
+.ansarea .ahd2{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-bottom:11px}
+.ansarea .ttl{display:inline-flex;align-items:center;gap:8px;font-size:20px;font-weight:800;
+  color:var(--ink);letter-spacing:.01em;line-height:1.4}
+.ansarea .ttl::before{content:"✎";display:inline-flex;align-items:center;justify-content:center;
+  width:27px;height:27px;border-radius:8px;background:var(--green-soft);color:var(--green);
+  font-size:15px;font-weight:700}
+.ansarea .ahint{font-size:12.5px;color:var(--ink3);line-height:1.6}
+.ansarea textarea{display:block;width:100%;min-height:170px;border:1px solid var(--line2);
+  border-radius:10px;padding:12px 14px;font-family:var(--serif);font-size:14.5px;
+  line-height:1.85;color:var(--ink);background:var(--card);resize:vertical;outline:none;transition:.15s}
+.ansarea textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+.ansarea textarea::placeholder{color:var(--ink4)}
+.ansarea .aacts{display:flex;gap:9px;flex-wrap:wrap;margin-top:11px}
+.ansarea .aacts .btn{flex:0 0 auto}
+.mansw .ahd .rt{margin-left:auto}
+@media(max-width:760px){
+  .ansarea{margin-top:14px;padding:14px 13px 13px;border-radius:12px}
+  .ansarea .ahd2{gap:5px 9px;margin-bottom:10px}
+  .ansarea .ttl{font-size:19px}
+  .ansarea textarea{min-height:200px;font-size:16px;padding:12px 13px}
+  .ansarea .ahint{font-size:12px}
+  .ansarea .aacts .btn{flex:1 1 46%;justify-content:center;padding:11px 12px}
+}
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="tbin">
+    <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20.5V5a1.5 1.5 0 011.5-1.5H12v17H5.5A1.5 1.5 0 004 20.5z"/><path d="M20 20.5V5a1.5 1.5 0 00-1.5-1.5H12v17h6.5A1.5 1.5 0 0120 20.5z"/><path d="M7 8h2M7 11.5h2M15 8h2M15 11.5h2" stroke-width="1.5" opacity=".65"/></svg></div>
+    <div class="brand"><b>八上地理 · 非选择题题库<em class="city">深圳</em></b><span>深圳真题 · 湘教版（2024）· 期末考试版</span></div>
+    <div class="navs">
+      <button class="nv on" id="nv-home" onclick="go('home')">首页</button>
+      <button class="nv" id="nv-points" onclick="go('points')">按课时</button>
+      <button class="nv" id="nv-search" onclick="openSearch()">搜题</button>
+      <button class="nv" id="nv-hb" onclick="go('handbook')">满分答题手册</button>
+      <div class="hud"><span>已练 <b id="hudDone">0</b></span><span>自评合格 <b id="hudAcc">–</b></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- ========== 首页 ========== -->
+<div class="page on" id="page-home">
+  <div class="hero">
+    <div class="hero-main">
+      <div class="tags">
+        <span class="tg red">期末考试版</span>
+        <span class="tg out">非选择题</span><span class="tg out">综合题</span><span class="tg out">读图分析</span>
+      </div>
+      <h1><span class="ln"><span class="nw">深圳八上地理真题</span><em>非选择题题库</em></span></h1>
+      <p class="sub" id="heroSub">载入中…</p>
+      <div class="cta">
+        <button class="btn pri" onclick="startSeq()">全题库顺序刷题</button>
+        <button class="btn gho" onclick="startRandom()">随机练习</button>
+        <button class="btn gho" onclick="go('points')">按考点练习</button>
+        <button class="btn gho" onclick="go('handbook')">满分答题手册</button>
+      </div>
+      <div class="stats" id="heroStats"></div>
+    </div>
+    <div class="cw">
+      <img id="coverImg" alt="湘教版《地理》八年级上册封面"
+        src="https://gcore.jsdelivr.net/gh/leovchen/sz8geo-material@main/images/cover.webp" onerror="this.onerror=null;this.src='images/cover.webp'"
+        sizes="(max-width:620px) 42px, 240px">
+      <div class="cap"><b>湘教版《地理》八年级上册</b><span>期末考试版 · 全册 15 课</span></div>
+    </div>
+  </div>
+
+  <!-- 01 练习方式 -->
+  <div class="sec">
+    <div class="sh"><span class="sn">01</span><h2>选一种方式，开始练</h2><span class="rt">九个入口</span></div>
+    <p class="ssub">主观题不自动判分：先独立思考，写完再点「查看答案」对答案、看逐问解析，然后自评。</p>
+    <div class="modes">
+      <button class="mode" onclick="go('points')">
+        <span class="ser">01</span><span class="idx">专项突破</span>
+        <h3>按课时练习</h3>
+        <p>章 → 课时 → 考点逐层展开，哪一课没吃透就点哪一课。</p>
+        <div class="mt"><i id="m1l">0 课</i><i id="m1p">0 考点</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="startRandom()">
+        <span class="ser">02</span><span class="idx">快速自测</span>
+        <h3>随机练习</h3>
+        <p>全库随机抽一组非选择题，练完可继续下一组，保持考前手感。</p>
+        <div class="mt"><i>全库随机</i><i id="m2n">0 组</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="startHot()">
+        <span class="ser">03</span><span class="idx">考前冲刺</span>
+        <h3>高频冲刺</h3>
+        <p>只练考得最多的考点，把必考内容先拿稳。</p>
+        <div class="mt"><i>TOP 10 考点</i><i id="m3q">0 组</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="startStage('期末')">
+        <span class="ser">04</span><span class="idx">期末专场</span>
+        <h3>期末真题</h3>
+        <p>只做期末卷的非选择题，按学期末考试的要求练整卷节奏。</p>
+        <div class="mt"><i id="m4n">0 组</i><i>期末卷</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="openSchoolList()">
+        <span class="ser">05</span><span class="idx">名校加持</span>
+        <h3>名校真题</h3>
+        <p>只看深圳名校校卷：深圳实验、深圳中学、高级中学、百合外国语、耀华……</p>
+        <div class="mt"><i id="m5n">0 所</i><i>含区统考</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="openCityList()">
+        <span class="ser">06</span><span class="idx">横向参照</span>
+        <h3>外地真题</h3>
+        <p>东莞、广州、汕头、茂名、惠州等 12 个地市的八上卷，对照深圳卷的问法差异。</p>
+        <div class="mt"><i id="m8n">0 市</i><i id="m8q">0 组</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="startSeq()">
+        <span class="ser">07</span><span class="idx">系统复习</span>
+        <h3>全库顺序刷题</h3>
+        <p>按第 1 课 → 第 20 课，单元 → 课时 → 考点一路刷到底。</p>
+        <div class="mt"><i id="m6n">0 组</i><i>可中断续做</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="openMarkPage()">
+        <span class="ser">08</span><span class="idx">反复巩固</span>
+        <h3>待复习本</h3>
+        <p>做题时点「标记待复习」，没掌握的题自动进本子，随时回来重做。</p>
+        <div class="mt"><i id="m7n">0 组</i><i>手动标记</i></div>
+        <span class="go">开始练习 →</span>
+      </button>
+      <button class="mode" onclick="openSearch()">
+        <span class="ser">09</span><span class="idx">直接定位</span>
+        <h3>全库搜题</h3>
+        <p>记得某个词却找不到那道题？搜题干、材料、考点、校名或 QID。</p>
+        <div class="mt"><i>题干 · 材料 · 考点</i><i>支持 QID</i></div>
+        <span class="go">输入关键词 →</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 02 名校真题精选 -->
+  <div class="sec">
+    <div class="sh"><span class="sn">02</span><h2>名校真题精选</h2><span class="rt" onclick="openSchoolList()">查看全部 →</span></div>
+    <p class="ssub">深圳各校校卷与区统考，按非选择题量排序。</p>
+    <div class="g4" id="schoolGrid"></div>
+  </div>
+
+  <!-- 03 按单元逐课过关 -->
+  <div class="sec">
+    <div class="sh"><span class="sn">03</span><h2>按单元逐课过关</h2><span class="rt" onclick="go('points')">全部课时 →</span></div>
+    <p class="ssub">点单元展开课时，每个课时下列出该课考点，点考点直接练。</p>
+    <div id="unitList"></div>
+  </div>
+
+  <!-- 04 高频考点柱状图 -->
+  <div class="sec">
+    <div class="sh"><span class="sn">04</span><h2>非选择题高频考点 TOP 10</h2><span class="rt">按考查组数</span></div>
+    <p class="ssub">出现越多，越是必考。点考点直接进入专项。</p>
+    <div class="ranks" id="rankList"></div>
+  </div>
+
+  <!-- 05 满分手册 -->
+  <div class="sec">
+    <div class="sh"><span class="sn">05</span><h2>满分答题手册</h2><span class="rt" onclick="go('handbook')">完整方法 →</span></div>
+    <p class="ssub">读题三步、读材料、急救指南、读图、材料关系、八大题型模板、得分点精算、抢分技巧。</p>
+    <div class="g2" id="hbPreview"></div>
+  </div>
+
+  <footer>
+    <b>数据来源</b>：用户本地真题集（2017—2026 学年）。含深圳各区统考与名校校卷的八上期末非选择题；另收佛山、广州、江门、清远、揭阳、汕头、汕尾、肇庆、阳江 9 市的期末卷，合计 49 组非选择题、190 个小问。<br>
+    <b>说明</b>：材料、设问、参考答案与解析均取自原卷解析版，未改写；原卷未附答案的如实标注。<br>
+    <b>使用</b>：练习进度、自评与待复习标记保存在本机浏览器，离线可用；清除浏览器数据会重置。
+  </footer>
+</div>
+
+<!-- ========== 按课时 / 考点 ========== -->
+<div class="page" id="page-points">
+  <button class="back" onclick="goBack()">返回上一层</button>
+  <div class="sec" style="margin-top:4px">
+    <div class="sh"><span class="sn">01</span><h2>按课时练习</h2><span class="rt" id="ptTotal"></span></div>
+    <p class="ssub">全册 20 课按单元分组，展开后可见课时与考点题量。</p>
+    <div class="filters" id="unitFilter"></div>
+    <div id="pointList"></div>
+  </div>
+</div>
+
+<!-- ========== 名校真题 ========== -->
+<div class="page" id="page-schools">
+  <button class="back" onclick="goBack()">返回上一层</button>
+  <div class="sec" style="margin-top:4px">
+    <div class="sh"><span class="sn">01</span><h2>名校真题</h2><span class="rt" id="schoolTotal"></span></div>
+    <p class="ssub">点校名进入该校全部非选择题，按课时先后排列。</p>
+    <div id="schoolAll"></div>
+  </div>
+</div>
+
+<!-- ========== 外地真题 ========== -->
+<div class="page" id="page-cities">
+  <button class="back" onclick="goBack()">返回上一层</button>
+  <div class="sec" style="margin-top:4px">
+    <div class="sh"><span class="sn">01</span><h2>外地真题</h2><span class="rt" id="cityTotal"></span></div>
+    <p class="ssub">广东省内其他地市的八上非选择题，按地市归集，可用来对照深圳卷的设问差异。</p>
+    <div id="cityAll"></div>
+  </div>
+</div>
+
+<!-- ========== 待复习本 ========== -->
+<div class="page" id="page-marks">
+  <button class="back" onclick="goBack()">返回上一层</button>
+  <div class="sec" style="margin-top:4px">
+    <div class="sh"><span class="sn">01</span><h2>待复习本</h2><span class="rt" id="markTotal"></span></div>
+    <p class="ssub">你在做题时标记的题目都在这里，随时回来重做。</p>
+    <div id="markList"></div>
+  </div>
+</div>
+
+<!-- ========== 答题页 ========== -->
+<div class="page" id="page-quiz">
+  <button class="back" onclick="quitQuiz()">退出练习</button>
+  <button class="back simback" id="btnSimBack" onclick="backToOrigin()" style="display:none">← 返回原题</button>
+  <div class="qzbar"><i id="qzBar" style="width:0%"></i></div>
+  <div class="qzhd">
+    <span class="prog"><b id="qzProg">1 / 1</b></span>
+    <span class="meta"><i id="qzMode"></i><span id="qzTime"></span></span>
+  </div>
+  <div id="qzContent"></div>
+  <div class="mact">
+    <button class="btn gho sm" id="btnPrev" onclick="prevQ()">上一题</button>
+    <button class="btn pri sm" id="btnNext" onclick="nextQ()">下一题 →</button>
+    <button class="btn gho sm" id="btnMark" onclick="toggleMark()">标记待复习</button>
+    <span class="qt" id="actHint"></span>
+  </div>
+</div>
+
+<!-- ========== 练习结果 ========== -->
+<div class="page" id="page-result">
+  <button class="back" onclick="go('home')">返回首页</button>
+  <div id="resBody"></div>
+</div>
+
+<!-- ========== 搜题 ========== -->
+<div class="page" id="page-search">
+  <button class="back" onclick="goBack()">返回上一层</button>
+  <div class="sec" style="margin-top:4px">
+    <div class="sh"><span class="sn">01</span><h2>搜题</h2><span class="rt">题干 / 材料 / 考点 / 学校 / QID</span></div>
+    <div class="srchbar">
+      <input id="searchInput" type="search" placeholder="输入关键词，如：等高线、气候类型、板块构造、人口分布，或 QID 如 M0074" onkeydown="if(event.key==='Enter')doSearch()">
+      <button class="btn pri sm" onclick="doSearch()">搜索</button>
+    </div>
+    <div id="searchResult"></div>
+  </div>
+</div>
+
+<!-- ========== 满分答题手册 ========== -->
+<div class="page" id="page-handbook">
+  <button class="back" onclick="goBack()">返回上一层</button>
+  <div class="sec" style="margin-top:4px">
+    <div class="sh"><span class="sn">06</span><h2>满分答题手册</h2>
+      <span class="rt" style="margin-left:auto">
+        <button class="btn pri sm" onclick="exportHandbookPDF()">导出 PDF</button>
+        <button class="btn gho sm" onclick="window.print()">直接打印</button>
+      </span>
+    </div>
+    <p class="ssub">点「导出 PDF」会打开打印对话框，选择「目标：另存为 PDF」即可得到一份干净的讲义；建议在「更多设置」里勾选「背景图形」以保留色块。</p>
+  </div>
+  <div class="hb" id="hbBody" data-static="1"><div class="hbintro"><p class="ssub">基于深圳 57 组期末非选择题规律提炼 · 覆盖湘教版（2024）全册 16 节</p><div class="stats"><div class="st"><div class="n">80</div><div class="l">组非选择题提炼</div></div><div class="st"><div class="n">318</div><div class="l">小问逐问拆解</div></div><div class="st"><div class="n">8</div><div class="l">大题型模板</div></div><div class="st"><div class="n">80</div><div class="l">组配图/表格题</div></div></div></div><div class="hbtoc"><a href="javascript:void(0)" onclick="hbJump('1')"><span class="n">第1章</span><span>读题技巧</span></a><a href="javascript:void(0)" onclick="hbJump('2')"><span class="n">第2章</span><span>读材料</span></a><a href="javascript:void(0)" onclick="hbJump('3')"><span class="n">第3章</span><span>急救指南</span></a><a href="javascript:void(0)" onclick="hbJump('4')"><span class="n">第4章</span><span>读图技巧</span></a><a href="javascript:void(0)" onclick="hbJump('5')"><span class="n">第5章</span><span>出图意图</span></a><a href="javascript:void(0)" onclick="hbJump('6')"><span class="n">第6章</span><span>材料关系</span></a><a href="javascript:void(0)" onclick="hbJump('7')"><span class="n">第7章</span><span>八大题型模板</span></a><a href="javascript:void(0)" onclick="hbJump('8')"><span class="n">第8章</span><span>得分点精算</span></a><a href="javascript:void(0)" onclick="hbJump('9')"><span class="n">第9章</span><span>抢分技巧</span></a><a href="javascript:void(0)" onclick="hbJump('10')"><span class="n">第10章</span><span>高频考点</span></a></div><div class="hb"><div class="hbch" id="hbch-1"><h3><span class="no">第1章</span>读题技巧：审题的黄金三步</h3>
+<p class="lead">深圳地理卷非选择题通常 2 大题、共 25 分，每题 4—5 小问、6—8 分。分值小、问数多，意味着每一问都必须踩到点子上，审题一旦偏，整问零分。</p>
+<h4>第一步：先读设问，带着问题读材料</h4>
+<p><b>正确姿势：</b>先把 4—5 个小问扫一遍，圈出每问的动词与限定词，再回头读材料与图。<b>错误姿势：</b>先通读材料再逐个找答案，往往读到后半段已忘了前半段的数据。</p>
+<div class="tip"><b>深圳卷规律：</b>设问顺序基本对应材料顺序——第（1）问看材料一或图 1，第（3）问看表 1，最后一问多为开放建议题。先扫设问，就知道每则材料和每张图各自管哪一问。</div>
+<h4>第二步：拆设问的四要素</h4>
+<table>
+<tr><th>要素</th><th>常见表述</th><th>作用</th></tr>
+<tr><td>行为动词</td><td>说出、指出、简述、概括、分析、比较、评价、提出建议</td><td>决定答案的详略：「说出」一句即可，「分析」要写因果</td></tr>
+<tr><td>限定词</td><td>从气候角度、从地形角度、结合材料、据图、至少两点</td><td>划定答题范围，越界不给分</td></tr>
+<tr><td>对象</td><td>肯尼亚茶树、深圳天气、该岛温泉</td><td>决定调用哪一章知识</td></tr>
+<tr><td>分值</td><td>（2 分）（4 分）</td><td>决定写几点：一般 1 点 1—2 分</td></tr>
+</table>
+<h4>第三步：按分值决定点数</h4>
+<p>2 分写 1 点（或 2 个短句）；4 分写 2 点；6 分写 3 点。设问写明「至少答两点」时，宁多写一点，不要少写。空白一定 0 分，多写不扣分。</p>
+</div><div class="hbch" id="hbch-2"><h3><span class="no">第2章</span>读材料：三类材料三种读法</h3>
+<p class="lead">地理非选择题的材料分三类：文字材料、图像材料、表格数据。读法各不相同，混着读就会漏信息。</p>
+<h4>文字材料：只找「条件」与「结论」</h4>
+<p>文字材料通常给的是背景与条件，有效信息集中在三类句子上：<span class="hl">气候条件句</span>（温度区间、降水量、季节分配）、<span class="hl">生产条件句</span>（技术、市场、交通、劳动力）、<span class="hl">变化描述句</span>（面积扩大、水位上升、人口增加）。读到这三类句子立刻划线，它们几乎必进答案。</p>
+<div class="tip"><b>深圳卷典型：</b>「茶树生长最适温度 20℃—25℃，需水量较大」——这句话同时给了热量与水分两个答题抓手，第（2）问「分析种植茶树的优势气候条件」直接从它展开。</div>
+<h4>图像材料：先认图名，再定坐标</h4>
+<p>气候图看气温曲线与降水柱的配合；等高线图看等高距与疏密；区域图先找经纬度与海陆位置；示意图按箭头顺序读。不要一上来就找细节，先看清「这张图考什么」。</p>
+<h4>表格数据：横纵对比出结论</h4>
+<p>先读表头（单位、年份、项目），再横比（同一行不同列）与纵比（同一列不同行），最后找极值与趋势。结论必须从数据里推出，不能用常识替代数据。</p>
+<h4>材料里的三类「暗号」</h4>
+<table>
+<tr><th>暗号</th><th>原文长什么样</th><th>暗示要考</th></tr>
+<tr><td>数据对比</td><td>「占 71%」「高出 40%」「缩短 13 天」</td><td>让你算差距、说优势，答案必带数字或比较级</td></tr>
+<tr><td>因果连接</td><td>「由于……导致……」「因此……」</td><td>原因分析题的直接答案，可改写成答题句</td></tr>
+<tr><td>转折限定</td><td>「但」「然而」「仅」「不足」</td><td>往往是设问的落点，问题就藏在这一句</td></tr>
+</table>
+<div class="tip"><b>划线法：</b>读完材料后在旁边写三个词——条件、现象、结论。写不出这三个词的段落，多半是背景铺垫，答题时可以不看。</div>
+</div><div class="hbch" id="hbch-3"><h3><span class="no">第3章</span>急救指南：卡住时的四条出路</h3>
+<p class="lead">考场上遇到完全没思路的设问，不要留白。以下四条按优先级用。</p>
+<h4>① 回题干找同类词</h4>
+<p>设问问「原因」，就去材料里找「因为」「由于」「导致」这类因果连接词后的句子，八成就是答案。</p>
+<h4>② 用「自然＋人文」双线兜底</h4>
+<p>凡是问「条件」「原因」「影响」的，都可以先按两条线铺开：自然（位置、地形、气候、水源、土壤、资源）与人文（人口、市场、交通、技术、政策、资金）。哪怕只写对两条，也能拿到分。</p>
+<h4>③ 用「有利＋不利」双向作答</h4>
+<p>问「影响」「评价」时，先写有利再写不利，各一条，结构完整，评卷时更容易给满分。</p>
+<h4>④ 抄材料原句改成答题句</h4>
+<p>材料里的数据与现象就是最权威的依据。把「该地年降水量 800 毫米以上」改写成「降水较丰富，满足××生长需求」，既准确又省时。</p>
+</div><div class="hbch" id="hbch-4"><h3><span class="no">第4章</span>读图技巧：五类图各有读法</h3>
+<p class="lead">深圳卷的图题占非选择题七成以上，五类图必须各自练到条件反射。</p>
+<table>
+<tr><th>图型</th><th>读图顺序</th><th>高频设问</th></tr>
+<tr><td>等高线地形图</td><td>等高距 → 数值递变 → 疏密 → 部位名称 → 河流流向</td><td>判断部位、算相对高度、比较坡度、选址合理性</td></tr>
+<tr><td>气候资料图</td><td>最热月定半球 → 最冷月定温度带 → 雨季分配定类型</td><td>判断气候类型、描述气候特征、分析成因</td></tr>
+<tr><td>区域分布图</td><td>经纬度 → 海陆位置 → 邻区 → 标注城市与河流</td><td>描述位置、分析区位优势、比较区域差异</td></tr>
+<tr><td>统计图（柱/折线）</td><td>标题与单位 → 趋势 → 极值 → 异常点</td><td>描述变化、比较差异、推测原因</td></tr>
+<tr><td>示意图（原理图）</td><td>按箭头顺序读 → 找循环环节 → 对应原理</td><td>说明原理、判断环节、指出影响因素</td></tr>
+</table>
+<div class="tip"><b>等高线速判：</b>脊凸低（山脊向低处凸，分水岭）、谷凸高（山谷向高处凸，能发育河流）、重合即陡崖、两峰之间是鞍部。等高线越密坡越陡，河流越急。</div>
+<h4>等高线题的四步实操</h4>
+<p><b>第 1 步 读等高距：</b>相邻两条等高线的差值，一般 50 米或 100 米，所有高度计算都靠它。<br>
+<b>第 2 步 定部位：</b>闭合看高低定山峰或盆地，弯曲看方向定山脊或山谷，重合定陡崖，两峰之间定鞍部。<br>
+<b>第 3 步 算高度：</b>相对高度＝两点海拔之差；陡崖相对高度用「(n−1)×等高距 ≤ H &lt; (n+1)×等高距」估算。<br>
+<b>第 4 步 判合理性：</b>水厂取上游、化工厂放下游、公路沿等高线、聚落选平坦近水处。</p>
+<div class="tip"><b>命题人最爱设的坑：</b>把「山谷」画在等高线向高处凸的位置，学生按「凸出方向」直接判成山脊。记住口诀：<b>脊凸低、谷凸高</b>，凸向哪边先看数值大小，别看图形方向。</div>
+</div><div class="hbch" id="hbch-5"><h3><span class="no">第5章</span>出图意图：命题人为什么放这张图</h3>
+<p class="lead">每张图都有存在的理由，认出意图，就知道答案从哪来。</p>
+<h4>① 图是「信息源」</h4>
+<p>设问问「据图说明」，答案必须完全来自图。此时图上的数值、箭头、图例就是唯一依据，材料外的知识即便正确也不给分。</p>
+<h4>② 图是「对比项」</h4>
+<p>两图并排（如 1970 年与 2025 年的深圳景观），设问必问「变化」或「差异」。答题结构：先描述变化（由×变为×），再解释原因。</p>
+<h4>③ 图是「证据」</h4>
+<p>文字材料给出结论，图用来印证。设问常见「图中哪些信息支持这一结论」，要逐条列出图上的对应证据。</p>
+<h4>④ 图是「限定范围」</h4>
+<p>区域图把答题空间锁死在某地，凡是与该地不符的气候、地形都不能写。看清经纬度与海陆位置再动笔。</p>
+</div><div class="hbch" id="hbch-6"><h3><span class="no">第6章</span>材料关系：多则材料怎么串联</h3>
+<p class="lead">两则以上材料时，设问往往考「比较」或「综合」，必须先把材料之间的关系理清。</p>
+<h4>并列关系</h4>
+<p>材料一讲甲地、材料二讲乙地，设问问「比较两地差异」。答题用对照结构：甲……；乙……；差异在于……。</p>
+<h4>递进关系</h4>
+<p>材料一给现象，材料二给成因，材料三给对策。设问按递进顺序设，答案也要按「现象—成因—对策」的链条走。</p>
+<h4>总分类系</h4>
+<p>材料一是总述，后面几则分述不同方面（气候、地形、人口）。设问若问「综合说明」，就要把分述合并归纳，不能只答一则。</p>
+<div class="tip"><b>串联口诀：</b>并列做对比，递进写链条，总分先归纳再展开。判断方法看设问动词：比较→并列，分析原因→递进，概括→总分。</div>
+</div><div class="hbch" id="hbch-7"><h3><span class="no">第7章</span>八大题型模板</h3>
+<p class="lead">深圳地理非选择题的设问，八成落在以下八种题型里。每种都有固定的答题骨架。</p>
+<h4>题型 1：位置描述</h4>
+<div class="tip">半球位置（南/北、东/西）＋ 纬度位置（低/中/高纬、温度带）＋ 海陆位置（临×洋、位于×洲×部）＋ 相对位置（与×相邻）。</div>
+<h4>题型 2：气候特征与类型判断</h4>
+<div class="tip">先判类型（以温定带、以水定型），再写特征（全年/夏季/冬季的气温与降水），最后写成因（纬度、海陆、地形、洋流）。</div>
+<h4>题型 3：地形特征描述</h4>
+<div class="tip">地形类型（以×为主）＋ 地势起伏（×高×低）＋ 主要地形区分布 ＋ 特殊地貌（喀斯特、火山、冰川）。</div>
+<h4>题型 4：农业/工业区位条件</h4>
+<div class="tip">自然：地形、气候、水源、土壤；人文：市场、交通、劳动力、技术、政策。答题时先自然后人文，各写两点最稳。</div>
+<h4>题型 5：原因分析（自然现象）</h4>
+<div class="tip">找出「谁影响谁」的链条：纬度→太阳高度→气温；地形→抬升→降水；板块→交界→火山地震。链条写全，得分才全。</div>
+<h4>题型 6：影响与意义</h4>
+<div class="tip">分「有利／不利」或「经济／社会／生态」两维展开。生态影响必写生物多样性、水土、气候调节三条中的两条。</div>
+<h4>题型 7：比较差异</h4>
+<div class="tip">先定比较项（气温、降水、地形、人口、产业），再逐项对照，最后归纳一句「差异主要在于……」。只写单边不给分。</div>
+<h4>题型 8：开放建议／措施</h4>
+<div class="tip">按「工程措施＋生物措施＋管理措施」三层写：修水利、植树种草、立法限流、加强监测、公众教育。至少答两点，写成短句更清晰。</div>
+<h4>八题型速查表</h4>
+<table>
+<tr><th>设问动词</th><th>题型</th><th>第一句怎么写</th></tr>
+<tr><td>说出／指出</td><td>位置、特征描述</td><td>直接给结论，一句一点，不解释</td></tr>
+<tr><td>简述</td><td>过程、特征</td><td>按时间或空间顺序串成 2—3 句</td></tr>
+<tr><td>概括／归纳</td><td>共性提炼</td><td>先分述再合并，最后一句总括</td></tr>
+<tr><td>分析</td><td>原因、条件</td><td>「因为……所以……」，因果链写全</td></tr>
+<tr><td>比较</td><td>差异对照</td><td>「甲……；乙……」并列写，末尾点差异</td></tr>
+<tr><td>评价</td><td>影响、意义</td><td>有利一条、不利一条，分维展开</td></tr>
+<tr><td>提出建议</td><td>措施类</td><td>工程＋生物＋管理三层，至少两点</td></tr>
+<tr><td>说明理由</td><td>论证类</td><td>先给结论，再给两条依据</td></tr>
+</table>
+</div><div class="hbch" id="hbch-8"><h3><span class="no">第8章</span>得分点精算：分怎么丢的</h3>
+<p class="lead">非选择题的失分，九成不是「不会」，而是「没写到点上」。以下五类失分最常见。</p>
+<table>
+<tr><th>失分类型</th><th>典型表现</th><th>纠正方法</th></tr>
+<tr><td>答非所问</td><td>问「原因」答「现象」；问「影响」答「措施」</td><td>动笔前先把设问动词抄一遍，答案首字对应动词</td></tr>
+<tr><td>越界作答</td><td>问「据图」却写课本知识；问「气候角度」却答地形</td><td>圈出限定词，越界内容一律不写</td></tr>
+<tr><td>点数不足</td><td>4 分只写一句</td><td>按分值配点数，一点一行，分行书写</td></tr>
+<tr><td>因果断裂</td><td>「降水多」后不写「所以……」</td><td>每条答案都用「因为……所以……」自查一遍</td></tr>
+<tr><td>术语口语化</td><td>写「很热很湿」而非「全年高温多雨」</td><td>背熟气候、地形、区位三套术语</td></tr>
+</table>
+<div class="tip"><b>自查清单（每问交卷前过一遍）：</b>动词对上了吗？范围越界了吗？点数够吗？用了地理术语吗？写了因果链吗？</div>
+</div><div class="hbch" id="hbch-9"><h3><span class="no">第9章</span>抢分技巧：最后十分钟怎么用</h3>
+<p class="lead">非选择题写不完是常态，抢分的关键在「先写结构，后补细节」。</p>
+<h4>① 先骨架后血肉</h4>
+<p>每题先用关键词写出 2—3 条骨架，再回头补修饰。哪怕时间不够，骨架也能拿分；反过来先雕琢第一条，后面全空。</p>
+<h4>② 空题也要写</h4>
+<p>完全不会的题，用「自然＋人文」「有利＋不利」双线兜底，写上两句就有机会得分。空白必定 0 分。</p>
+<h4>③ 抄材料不丢人</h4>
+<p>材料里的数字与现象是命题人给的依据，把原句改写成答题句式，既快又准。</p>
+<h4>④ 字迹与分行</h4>
+<p>一点一行、序号清楚，评卷时更容易找到得分点。整段密密麻麻的答案，采点容易漏。</p>
+</div><div class="hbch" id="hbch-10"><h3><span class="no">第10章</span>高频考点速查（全册 16 节）</h3>
+<p class="lead">按湘教版（2024）八上目录整理，每节只留期末最常考的那一条。</p>
+<table>
+<tr><th>章节</th><th>期末高频考查点</th></tr>
+<tr><td>第1节 我们身边的地理</td><td>地理与生活、生产的关系；乡土地理（深圳景观变化）</td></tr>
+<tr><td>第2节 我们怎样学地理</td><td>地图三要素；比例尺换算与大小比较；等高线判读；地图选择</td></tr>
+<tr><td>第3节 地球与地球仪</td><td>经纬网定位；东西半球界线 20°W／160°E；经纬线特征</td></tr>
+<tr><td>第4节 地球的运动</td><td>自转与公转的差异；二分二至与昼夜长短；五带划分</td></tr>
+<tr><td>第5节 世界的海陆分布</td><td>七分海三分陆；七大洲四大洋面积排序；大洲分界线</td></tr>
+<tr><td>第6节 世界的地形</td><td>五种陆地地形特征；世界地形之最；海底地形</td></tr>
+<tr><td>第7节 海陆变迁</td><td>海陆变迁证据；大陆漂移说；板块交界与火山地震</td></tr>
+<tr><td>第8节 世界的人口</td><td>人口分布规律；人口增长与自然增长率；人口问题</td></tr>
+<tr><td>第9节 世界的聚落</td><td>城乡景观差异；聚落形成条件；民居与自然环境</td></tr>
+<tr><td>第10节 丰富多彩的世界文化</td><td>三大人种；六种工作语言；三大宗教与建筑；文化遗产保护</td></tr>
+<tr><td>第11节 天气与天气预报</td><td>天气与气候的区别；天气符号；风向与风力；空气质量</td></tr>
+<tr><td>第12节 气温和降水</td><td>气温日较差与年较差；世界气温与降水分布规律</td></tr>
+<tr><td>第13节 影响气候的因素</td><td>纬度、海陆、地形、洋流四因素；气候与人类活动</td></tr>
+<tr><td>第14节 世界主要气候类型</td><td>热带四种、亚热带两种、温带三种的特征与分布</td></tr>
+<tr><td>第15节 发展中国家与发达国家</td><td>划分依据；南北差异；主要分布</td></tr>
+<tr><td>第16节 国际合作</td><td>南南合作与南北对话；经济全球化；北极航道与全球贸易</td></tr>
+</table>
+</div></div></div>
+</div>
+
+</div>
+
+<!-- 首屏只加载 11KB 聚合数据；题库分片与手册正文按需拉取 -->
+<script>window.MMETA={"total":49,"subs":190,"papers":25,"points":16,"chunks":5,"chunkSize":12,"years":["2023-2024","2024-2025","2025-2026"],"stages":["期末"],"withImg":47,"withTable":16,"local":30,"extGroups":19,"extCities":7};</script>
+<script>window.MLESSON={"3":"地球与地球仪","5":"世界的海陆分布","14":"世界主要气候类型","1":"我们身边的地理","2":"我们怎样学地理","9":"世界的聚落","10":"丰富多彩的世界文化","4":"地球的运动","13":"影响气候的因素","7":"海陆变迁","15":"发展中国家与发达国家","12":"气温和降水","16":"国际合作","6":"世界的地形","11":"天气与天气预报"};</script>
+<script>window.MAGG={"groups":80,"subs":318,"papers":38,"lessons":15,"local":57,"extGroups":23,"extCities":9,"withImg":80,"withTable":10,"ranks15":[{"name":"等高线地形图判读","count":13},{"name":"七大洲与四大洋","count":10},{"name":"亚热带与温带气候","count":9},{"name":"热带气候类型","count":5},{"name":"地球的公转","count":5},{"name":"降水的变化与分布","count":5},{"name":"板块构造与火山地震","count":4},{"name":"发达国家与发展中国家","count":3},{"name":"气候资料图判读","count":3},{"name":"陆地地形类型","count":3},{"name":"纬线与纬度","count":2},{"name":"乡土地理与区域认知","count":2},{"name":"气候与人类活动","count":2},{"name":"气候类型的分布规律","count":2},{"name":"聚落与城乡差异","count":1}],"units":[{"u":1,"name":"第一章 让我们走进地理","n":17,"sub":70,"lessons":[{"l":1,"name":"我们身边的地理","c":2},{"l":2,"name":"我们怎样学地理","c":15}],"points":[{"name":"等高线地形图判读","count":13},{"name":"乡土地理与区域认知","count":2},{"name":"选择适用的地图","count":1},{"name":"地图上的方向判断","count":1}]},{"u":2,"name":"第二章 认识地球","n":8,"sub":33,"lessons":[{"l":3,"name":"地球与地球仪","c":3},{"l":4,"name":"地球的运动","c":5}],"points":[{"name":"地球的公转","count":5},{"name":"纬线与纬度","count":2},{"name":"太空探索与航天","count":1}]},{"u":3,"name":"第三章 地球的面貌","n":18,"sub":67,"lessons":[{"l":5,"name":"世界的海陆分布","c":10},{"l":6,"name":"世界的地形","c":4},{"l":7,"name":"海陆变迁","c":4}],"points":[{"name":"七大洲与四大洋","count":10},{"name":"板块构造与火山地震","count":4},{"name":"陆地地形类型","count":3},{"name":"海底地形","count":1}]},{"u":4,"name":"第四章 世界的居民与文化","n":3,"sub":11,"lessons":[{"l":9,"name":"世界的聚落","c":2},{"l":10,"name":"丰富多彩的世界文化","c":1}],"points":[{"name":"聚落与城乡差异","count":1},{"name":"三大人种","count":1},{"name":"聚落形成与分布的条件","count":1}]},{"u":5,"name":"第五章 世界的气候","n":28,"sub":115,"lessons":[{"l":11,"name":"天气与天气预报","c":1},{"l":12,"name":"气温和降水","c":9},{"l":13,"name":"影响气候的因素","c":2},{"l":14,"name":"世界主要气候类型","c":16}],"points":[{"name":"亚热带与温带气候","count":9},{"name":"热带气候类型","count":5},{"name":"降水的变化与分布","count":5},{"name":"气候资料图判读","count":3},{"name":"气候与人类活动","count":2},{"name":"气候类型的分布规律","count":2},{"name":"气温的变化与分布","count":1},{"name":"天气预报与天气符号","count":1}]},{"u":6,"name":"第六章 世界的发展差异","n":6,"sub":22,"lessons":[{"l":15,"name":"发展中国家与发达国家","c":3},{"l":16,"name":"国际合作","c":3}],"points":[{"name":"发达国家与发展中国家","count":3},{"name":"资源环境与可持续发展","count":1},{"name":"南南合作","count":1},{"name":"交通运输与全球贸易","count":1}]}],"ranks":[{"name":"等高线地形图判读","count":13},{"name":"七大洲与四大洋","count":10},{"name":"亚热带与温带气候","count":9},{"name":"热带气候类型","count":5},{"name":"地球的公转","count":5},{"name":"降水的变化与分布","count":5},{"name":"板块构造与火山地震","count":4},{"name":"发达国家与发展中国家","count":3},{"name":"气候资料图判读","count":3},{"name":"陆地地形类型","count":3},{"name":"纬线与纬度","count":2},{"name":"乡土地理与区域认知","count":2},{"name":"气候与人类活动","count":2},{"name":"气候类型的分布规律","count":2},{"name":"聚落与城乡差异","count":1},{"name":"三大人种","count":1},{"name":"聚落形成与分布的条件","count":1},{"name":"太空探索与航天","count":1},{"name":"气温的变化与分布","count":1},{"name":"资源环境与可持续发展","count":1},{"name":"选择适用的地图","count":1},{"name":"地图上的方向判断","count":1},{"name":"南南合作","count":1},{"name":"海底地形","count":1},{"name":"天气预报与天气符号","count":1},{"name":"交通运输与全球贸易","count":1}],"schools":[{"n":"福田区","c":9},{"n":"罗湖区","c":8},{"n":"龙岗区","c":4},{"n":"南山区","c":4},{"n":"龙华区","c":4},{"n":"深圳实验学校","c":3},{"n":"高级中学","c":3},{"n":"江门市","c":3},{"n":"光明区晨鸣中学","c":2},{"n":"坪山区","c":2},{"n":"深圳市统考","c":2},{"n":"深圳中学等部分中学","c":2},{"n":"盐田区","c":2},{"n":"光明区","c":2},{"n":"耀华实验学校","c":2},{"n":"百合外国语学校","c":2},{"n":"盐田区外国语学校","c":2},{"n":"龙岗区宏扬学校","c":2},{"n":"佛山·顺德区","c":2},{"n":"广东华南师范大学附属中学","c":2},{"n":"清远·清城区","c":2},{"n":"广州·番禺区","c":2},{"n":"揭阳·惠来县","c":2},{"n":"揭阳·榕城区","c":2},{"n":"司马浦镇公办学校","c":2},{"n":"汕尾·城区","c":2},{"n":"宝安区","c":2},{"n":"肇庆·四会市","c":2},{"n":"阳江市","c":2}],"schoolAll":[{"n":"福田区","c":9},{"n":"罗湖区","c":8},{"n":"龙岗区","c":4},{"n":"南山区","c":4},{"n":"龙华区","c":4},{"n":"深圳实验学校","c":3},{"n":"高级中学","c":3},{"n":"江门市","c":3},{"n":"光明区晨鸣中学","c":2},{"n":"坪山区","c":2},{"n":"深圳市统考","c":2},{"n":"深圳中学等部分中学","c":2},{"n":"盐田区","c":2},{"n":"光明区","c":2},{"n":"耀华实验学校","c":2},{"n":"百合外国语学校","c":2},{"n":"盐田区外国语学校","c":2},{"n":"龙岗区宏扬学校","c":2},{"n":"佛山·顺德区","c":2},{"n":"广东华南师范大学附属中学","c":2},{"n":"清远·清城区","c":2},{"n":"广州·番禺区","c":2},{"n":"揭阳·惠来县","c":2},{"n":"揭阳·榕城区","c":2},{"n":"司马浦镇公办学校","c":2},{"n":"汕尾·城区","c":2},{"n":"宝安区","c":2},{"n":"肇庆·四会市","c":2},{"n":"阳江市","c":2}],"cities":[{"name":"深圳","c":57},{"name":"广州","c":4},{"name":"揭阳","c":4},{"name":"江门","c":3},{"name":"佛山","c":2},{"name":"清远","c":2},{"name":"汕头","c":2},{"name":"汕尾","c":2},{"name":"肇庆","c":2},{"name":"阳江","c":2}],"points":26,"hb":[{"no":"1","title":"读题技巧","lead":"先扫设问圈限定词，再回头读材料。"},{"no":"2","title":"读材料","lead":"文字找条件、图像认图名、表格比横纵。"},{"no":"3","title":"急救指南","lead":"自然＋人文、有利＋不利，双线兜底。"},{"no":"4","title":"读图技巧","lead":"五类图各有读法，等高线与气候图是重点。"},{"no":"5","title":"出图意图","lead":"图是信息源、对比项、证据还是限定范围。"},{"no":"6","title":"材料关系","lead":"并列做对比、递进写链条、总分先归纳。"},{"no":"7","title":"八大题型模板","lead":"位置、气候、地形、区位、原因、影响、比较、建议。"},{"no":"8","title":"得分点精算","lead":"五类常见失分与交卷前自查清单。"},{"no":"9","title":"抢分技巧","lead":"先骨架后血肉，空题也要写。"},{"no":"10","title":"高频考点","lead":"全册 16 节期末高频考查点速查。"}]};</script>
+<!-- 索引 22KB gz：与 app.js 并行下载，首页渲染不依赖它，
+     但用户点列表/练习时通常已就绪，省掉一次往返 -->
+<script defer src="https://cdn.jsdelivr.net/gh/leovchen/sz8geo-material@main/data/mindex.js?v=20261214p" onerror="this.onerror=null;this.src='data/mindex.js'"></script>
+<script src="app.js?v=20261214p"></script>
+
+<!-- 题库载入遮罩 -->
+<div class="loading" id="loading">
+  <div class="ldbox">
+    <span class="ldspin"></span>
+    <span id="loadingMsg">正在载入题库…</span>
+  </div>
+</div>
+
+<!-- 轻提示 -->
+<div class="toast" id="toast"></div>
+
+<!-- 图片放大 -->
+<div class="lightbox" id="lightbox">
+  <div class="lbbg"></div>
+  <button class="lbx" onclick="closeLightbox()" aria-label="关闭">✕</button>
+  <button class="lbn lbleft" id="lbPrev" onclick="stepLightbox(-1)" aria-label="上一张">‹</button>
+  <button class="lbn lbright" id="lbNext" onclick="stepLightbox(1)" aria-label="下一张">›</button>
+  <figure class="lbfig">
+    <img id="lbImg" alt="">
+    <figcaption><span id="lbCap"></span><span id="lbSize"></span></figcaption>
+  </figure>
+</div>
+</body>
+</html>
