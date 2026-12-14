@@ -1,0 +1,1 @@
+window.MMETA={"total":49,"subs":190,"papers":25,"points":16,"chunks":5,"chunkSize":12,"years":["2023-2024","2024-2025","2025-2026"],"stages":["期末"],"withImg":47,"withTable":16,"local":30,"extGroups":19,"extCities":7};
