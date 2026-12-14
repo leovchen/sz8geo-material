@@ -1,4 +1,4 @@
-const BUILD = 'v14';
+const BUILD = 'v15';
 /* install 不做任何网络预缓存：GH Pages 的 index.html 首字节动辄数秒，
    若放进 waitUntil 会把 SW 卡在 installing、二次访问缓存永远不生效。
    导航壳改由 fetch 拦截时在后台写入缓存，install 本身瞬时完成。 */
